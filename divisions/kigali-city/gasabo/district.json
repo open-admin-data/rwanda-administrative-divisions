@@ -1,0 +1,47 @@
+{
+  "id": "RW12",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gasabo",
+    "en": "Gasabo",
+    "slug": "gasabo"
+  },
+  "code": {
+    "id": "RW12",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW1",
+    "level": 1,
+    "name": {
+      "local": "Kigali City",
+      "en": "Kigali City",
+      "slug": "kigali-city"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW1",
+      "level": 1,
+      "name": {
+        "local": "Kigali City",
+        "en": "Kigali City",
+        "slug": "kigali-city"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.884",
+    "lon": "30.133"
+  },
+  "metadata": {},
+  "source": {}
+}

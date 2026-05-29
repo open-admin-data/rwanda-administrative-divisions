@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW5501",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gahara",
+      "en": "Gahara",
+      "slug": "gahara"
+    },
+    "code": {
+      "id": "RW5501",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.345",
+      "lon": "30.512"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5502",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatore",
+      "en": "Gatore",
+      "slug": "gatore"
+    },
+    "code": {
+      "id": "RW5502",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.339",
+      "lon": "30.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5503",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigarama",
+      "en": "Kigarama",
+      "slug": "kigarama"
+    },
+    "code": {
+      "id": "RW5503",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.351",
+      "lon": "30.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5504",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigina",
+      "en": "Kigina",
+      "slug": "kigina"
+    },
+    "code": {
+      "id": "RW5504",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.261",
+      "lon": "30.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5505",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kirehe",
+      "en": "Kirehe",
+      "slug": "kirehe"
+    },
+    "code": {
+      "id": "RW5505",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.261",
+      "lon": "30.628"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5506",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mahama",
+      "en": "Mahama",
+      "slug": "mahama"
+    },
+    "code": {
+      "id": "RW5506",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.261",
+      "lon": "30.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5507",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mpanga",
+      "en": "Mpanga",
+      "slug": "mpanga"
+    },
+    "code": {
+      "id": "RW5507",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.093",
+      "lon": "30.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5508",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musaza",
+      "en": "Musaza",
+      "slug": "musaza"
+    },
+    "code": {
+      "id": "RW5508",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.35",
+      "lon": "30.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5509",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mushikiri",
+      "en": "Mushikiri",
+      "slug": "mushikiri"
+    },
+    "code": {
+      "id": "RW5509",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.19",
+      "lon": "30.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5510",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nasho",
+      "en": "Nasho",
+      "slug": "nasho"
+    },
+    "code": {
+      "id": "RW5510",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.109",
+      "lon": "30.72"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5511",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamugari",
+      "en": "Nyamugari",
+      "slug": "nyamugari"
+    },
+    "code": {
+      "id": "RW5511",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.309",
+      "lon": "30.788"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5512",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarubuye",
+      "en": "Nyarubuye",
+      "slug": "nyarubuye"
+    },
+    "code": {
+      "id": "RW5512",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW55",
+      "level": 2,
+      "name": {
+        "local": "Kirehe",
+        "en": "Kirehe",
+        "slug": "kirehe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW55",
+        "level": 2,
+        "name": {
+          "local": "Kirehe",
+          "en": "Kirehe",
+          "slug": "kirehe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.204",
+      "lon": "30.758"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

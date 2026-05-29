@@ -1,0 +1,47 @@
+{
+  "id": "RW26",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ruhango",
+    "en": "Ruhango",
+    "slug": "ruhango"
+  },
+  "code": {
+    "id": "RW26",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 9
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.193",
+    "lon": "29.776"
+  },
+  "metadata": {},
+  "source": {}
+}

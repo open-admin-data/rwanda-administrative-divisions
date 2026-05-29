@@ -1,0 +1,21 @@
+# Rwanda Administrative Divisions — Full Reference
+
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Per-Province Data Files
+
+- [Kigali City](https://github.com/open-admin-data/rwanda-administrative-divisions/blob/main/docs/llms-full/kigali-city.txt) — 3 districts, 35 sectors
+- [Southern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/blob/main/docs/llms-full/southern-province.txt) — 8 districts, 101 sectors
+- [Western Province](https://github.com/open-admin-data/rwanda-administrative-divisions/blob/main/docs/llms-full/western-province.txt) — 7 districts, 96 sectors
+- [Northern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/blob/main/docs/llms-full/northern-province.txt) — 5 districts, 89 sectors
+- [Eastern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/blob/main/docs/llms-full/eastern-province.txt) — 7 districts, 95 sectors
+
+## Summary
+
+| Province | Districts | Sectors | 
+|---|---|---|
+| Kigali City | 3 | 35 | 
+| Southern Province | 8 | 101 | 
+| Western Province | 7 | 96 | 
+| Northern Province | 5 | 89 | 
+| Eastern Province | 7 | 95 | 

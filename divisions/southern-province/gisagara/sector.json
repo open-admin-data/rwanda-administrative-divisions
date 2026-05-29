@@ -1,0 +1,704 @@
+[
+  {
+    "id": "RW2201",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gikonko",
+      "en": "Gikonko",
+      "slug": "gikonko"
+    },
+    "code": {
+      "id": "RW2201",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.478",
+      "lon": "29.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2202",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gishubi",
+      "en": "Gishubi",
+      "slug": "gishubi"
+    },
+    "code": {
+      "id": "RW2202",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.586",
+      "lon": "29.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2203",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kansi",
+      "en": "Kansi",
+      "slug": "kansi"
+    },
+    "code": {
+      "id": "RW2203",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.698",
+      "lon": "29.785"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2204",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibirizi",
+      "en": "Kibirizi",
+      "slug": "kibirizi"
+    },
+    "code": {
+      "id": "RW2204",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.444",
+      "lon": "29.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2205",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigembe",
+      "en": "Kigembe",
+      "slug": "kigembe"
+    },
+    "code": {
+      "id": "RW2205",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.737",
+      "lon": "29.764"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2206",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mamba",
+      "en": "Mamba",
+      "slug": "mamba"
+    },
+    "code": {
+      "id": "RW2206",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.473",
+      "lon": "29.926"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2207",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muganza",
+      "en": "Muganza",
+      "slug": "muganza"
+    },
+    "code": {
+      "id": "RW2207",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.642",
+      "lon": "29.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2208",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mugombwa",
+      "en": "Mugombwa",
+      "slug": "mugombwa"
+    },
+    "code": {
+      "id": "RW2208",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.704",
+      "lon": "29.835"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2209",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukindo",
+      "en": "Mukindo",
+      "slug": "mukindo"
+    },
+    "code": {
+      "id": "RW2209",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.739",
+      "lon": "29.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2210",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musha",
+      "en": "Musha",
+      "slug": "musha"
+    },
+    "code": {
+      "id": "RW2210",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.909",
+      "lon": "30.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2211",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ndora",
+      "en": "Ndora",
+      "slug": "ndora"
+    },
+    "code": {
+      "id": "RW2211",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.598",
+      "lon": "29.837"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2212",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyanza",
+      "en": "Nyanza",
+      "slug": "nyanza"
+    },
+    "code": {
+      "id": "RW2212",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.786",
+      "lon": "29.735"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2213",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Save",
+      "en": "Save",
+      "slug": "save"
+    },
+    "code": {
+      "id": "RW2213",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW22",
+      "level": 2,
+      "name": {
+        "local": "Gisagara",
+        "en": "Gisagara",
+        "slug": "gisagara"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW22",
+        "level": 2,
+        "name": {
+          "local": "Gisagara",
+          "en": "Gisagara",
+          "slug": "gisagara"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.55",
+      "lon": "29.796"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW3401",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bigogwe",
+      "en": "Bigogwe",
+      "slug": "bigogwe"
+    },
+    "code": {
+      "id": "RW3401",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.599",
+      "lon": "29.427"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3402",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Jenda",
+      "en": "Jenda",
+      "slug": "jenda"
+    },
+    "code": {
+      "id": "RW3402",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.571",
+      "lon": "29.476"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3403",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Jomba",
+      "en": "Jomba",
+      "slug": "jomba"
+    },
+    "code": {
+      "id": "RW3403",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.72",
+      "lon": "29.584"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3404",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabatwa",
+      "en": "Kabatwa",
+      "slug": "kabatwa"
+    },
+    "code": {
+      "id": "RW3404",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.557",
+      "lon": "29.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3405",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karago",
+      "en": "Karago",
+      "slug": "karago"
+    },
+    "code": {
+      "id": "RW3405",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.645",
+      "lon": "29.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3406",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kintobo",
+      "en": "Kintobo",
+      "slug": "kintobo"
+    },
+    "code": {
+      "id": "RW3406",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.605",
+      "lon": "29.554"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3407",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukamira",
+      "en": "Mukamira",
+      "slug": "mukamira"
+    },
+    "code": {
+      "id": "RW3407",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.57",
+      "lon": "29.498"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3408",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muringa",
+      "en": "Muringa",
+      "slug": "muringa"
+    },
+    "code": {
+      "id": "RW3408",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.736",
+      "lon": "29.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3409",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rambura",
+      "en": "Rambura",
+      "slug": "rambura"
+    },
+    "code": {
+      "id": "RW3409",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.69",
+      "lon": "29.49"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3410",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugera",
+      "en": "Rugera",
+      "slug": "rugera"
+    },
+    "code": {
+      "id": "RW3410",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.631",
+      "lon": "29.607"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3411",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rurembo",
+      "en": "Rurembo",
+      "slug": "rurembo"
+    },
+    "code": {
+      "id": "RW3411",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.655",
+      "lon": "29.58"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3412",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shyira",
+      "en": "Shyira",
+      "slug": "shyira"
+    },
+    "code": {
+      "id": "RW3412",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW34",
+      "level": 2,
+      "name": {
+        "local": "Nyabihu",
+        "en": "Nyabihu",
+        "slug": "nyabihu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW34",
+        "level": 2,
+        "name": {
+          "local": "Nyabihu",
+          "en": "Nyabihu",
+          "slug": "nyabihu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.69",
+      "lon": "29.606"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

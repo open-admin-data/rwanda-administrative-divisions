@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW5601",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashanda",
+      "en": "Gashanda",
+      "slug": "gashanda"
+    },
+    "code": {
+      "id": "RW5601",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.171",
+      "lon": "30.475"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5602",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Jarama",
+      "en": "Jarama",
+      "slug": "jarama"
+    },
+    "code": {
+      "id": "RW5602",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.281",
+      "lon": "30.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5603",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karembo",
+      "en": "Karembo",
+      "slug": "karembo"
+    },
+    "code": {
+      "id": "RW5603",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.131",
+      "lon": "30.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5604",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kazo",
+      "en": "Kazo",
+      "slug": "kazo"
+    },
+    "code": {
+      "id": "RW5604",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.21",
+      "lon": "30.495"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5605",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibungo",
+      "en": "Kibungo",
+      "slug": "kibungo"
+    },
+    "code": {
+      "id": "RW5605",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.137",
+      "lon": "30.57"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5606",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mugesera",
+      "en": "Mugesera",
+      "slug": "mugesera"
+    },
+    "code": {
+      "id": "RW5606",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.119",
+      "lon": "30.362"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5607",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murama",
+      "en": "Murama",
+      "slug": "murama"
+    },
+    "code": {
+      "id": "RW5607",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.225",
+      "lon": "30.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5608",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mutenderi",
+      "en": "Mutenderi",
+      "slug": "mutenderi"
+    },
+    "code": {
+      "id": "RW5608",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.286",
+      "lon": "30.48"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5609",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Remera",
+      "en": "Remera",
+      "slug": "remera"
+    },
+    "code": {
+      "id": "RW5609",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.093",
+      "lon": "30.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5610",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukira",
+      "en": "Rukira",
+      "slug": "rukira"
+    },
+    "code": {
+      "id": "RW5610",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.158",
+      "lon": "30.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5611",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukumberi",
+      "en": "Rukumberi",
+      "slug": "rukumberi"
+    },
+    "code": {
+      "id": "RW5611",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.168",
+      "lon": "30.322"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5612",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rurenge",
+      "en": "Rurenge",
+      "slug": "rurenge"
+    },
+    "code": {
+      "id": "RW5612",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.109",
+      "lon": "30.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5613",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Sake",
+      "en": "Sake",
+      "slug": "sake"
+    },
+    "code": {
+      "id": "RW5613",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.228",
+      "lon": "30.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5614",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Zaza",
+      "en": "Zaza",
+      "slug": "zaza"
+    },
+    "code": {
+      "id": "RW5614",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW56",
+      "level": 2,
+      "name": {
+        "local": "Ngoma",
+        "en": "Ngoma",
+        "slug": "ngoma"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW56",
+        "level": 2,
+        "name": {
+          "local": "Ngoma",
+          "en": "Ngoma",
+          "slug": "ngoma"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.146",
+      "lon": "30.391"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RW3701",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bushekeri",
+      "en": "Bushekeri",
+      "slug": "bushekeri"
+    },
+    "code": {
+      "id": "RW3701",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.434",
+      "lon": "29.109"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3702",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bushenge",
+      "en": "Bushenge",
+      "slug": "bushenge"
+    },
+    "code": {
+      "id": "RW3702",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.425",
+      "lon": "28.996"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3703",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyato",
+      "en": "Cyato",
+      "slug": "cyato"
+    },
+    "code": {
+      "id": "RW3703",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.42",
+      "lon": "29.258"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3704",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gihombo",
+      "en": "Gihombo",
+      "slug": "gihombo"
+    },
+    "code": {
+      "id": "RW3704",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.198",
+      "lon": "29.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3705",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kagano",
+      "en": "Kagano",
+      "slug": "kagano"
+    },
+    "code": {
+      "id": "RW3705",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.345",
+      "lon": "29.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3706",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kanjongo",
+      "en": "Kanjongo",
+      "slug": "kanjongo"
+    },
+    "code": {
+      "id": "RW3706",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.34",
+      "lon": "29.172"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3707",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karambi",
+      "en": "Karambi",
+      "slug": "karambi"
+    },
+    "code": {
+      "id": "RW3707",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.318",
+      "lon": "29.274"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3708",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karengera",
+      "en": "Karengera",
+      "slug": "karengera"
+    },
+    "code": {
+      "id": "RW3708",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.524",
+      "lon": "29.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3709",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kirimbi",
+      "en": "Kirimbi",
+      "slug": "kirimbi"
+    },
+    "code": {
+      "id": "RW3709",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.259",
+      "lon": "29.228"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3710",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Macuba",
+      "en": "Macuba",
+      "slug": "macuba"
+    },
+    "code": {
+      "id": "RW3710",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.307",
+      "lon": "29.189"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3711",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mahembe",
+      "en": "Mahembe",
+      "slug": "mahembe"
+    },
+    "code": {
+      "id": "RW3711",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.239",
+      "lon": "29.283"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3712",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyabitekeri",
+      "en": "Nyabitekeri",
+      "slug": "nyabitekeri"
+    },
+    "code": {
+      "id": "RW3712",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.338",
+      "lon": "29.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3713",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rangiro",
+      "en": "Rangiro",
+      "slug": "rangiro"
+    },
+    "code": {
+      "id": "RW3713",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.425",
+      "lon": "29.188"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3714",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruharambuga",
+      "en": "Ruharambuga",
+      "slug": "ruharambuga"
+    },
+    "code": {
+      "id": "RW3714",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.468",
+      "lon": "29.028"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3715",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shangi",
+      "en": "Shangi",
+      "slug": "shangi"
+    },
+    "code": {
+      "id": "RW3715",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW37",
+      "level": 2,
+      "name": {
+        "local": "Nyamasheke",
+        "en": "Nyamasheke",
+        "slug": "nyamasheke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW37",
+        "level": 2,
+        "name": {
+          "local": "Nyamasheke",
+          "en": "Nyamasheke",
+          "slug": "nyamasheke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.393",
+      "lon": "29.028"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

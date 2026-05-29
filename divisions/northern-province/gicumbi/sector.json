@@ -1,0 +1,1136 @@
+[
+  {
+    "id": "RW4501",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bukure",
+      "en": "Bukure",
+      "slug": "bukure"
+    },
+    "code": {
+      "id": "RW4501",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.811",
+      "lon": "30.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4502",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bwisige",
+      "en": "Bwisige",
+      "slug": "bwisige"
+    },
+    "code": {
+      "id": "RW4502",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.557",
+      "lon": "30.13"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4503",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Byumba",
+      "en": "Byumba",
+      "slug": "byumba"
+    },
+    "code": {
+      "id": "RW4503",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.576",
+      "lon": "30.05"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4504",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyumba",
+      "en": "Cyumba",
+      "slug": "cyumba"
+    },
+    "code": {
+      "id": "RW4504",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.467",
+      "lon": "30.011"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4505",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Giti",
+      "en": "Giti",
+      "slug": "giti"
+    },
+    "code": {
+      "id": "RW4505",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.782",
+      "lon": "30.235"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4506",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kageyo",
+      "en": "Kageyo",
+      "slug": "kageyo"
+    },
+    "code": {
+      "id": "RW4506",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.664",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4507",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kaniga",
+      "en": "Kaniga",
+      "slug": "kaniga"
+    },
+    "code": {
+      "id": "RW4507",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.441",
+      "lon": "30.049"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4508",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Manyagiro",
+      "en": "Manyagiro",
+      "slug": "manyagiro"
+    },
+    "code": {
+      "id": "RW4508",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.536",
+      "lon": "29.998"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4509",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Miyove",
+      "en": "Miyove",
+      "slug": "miyove"
+    },
+    "code": {
+      "id": "RW4509",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.613",
+      "lon": "29.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4510",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukarange",
+      "en": "Mukarange",
+      "slug": "mukarange"
+    },
+    "code": {
+      "id": "RW4510",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.9",
+      "lon": "30.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4511",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muko",
+      "en": "Muko",
+      "slug": "muko"
+    },
+    "code": {
+      "id": "RW4511",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.713",
+      "lon": "30.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4512",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mutete",
+      "en": "Mutete",
+      "slug": "mutete"
+    },
+    "code": {
+      "id": "RW4512",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.713",
+      "lon": "30.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4513",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamiyaga",
+      "en": "Nyamiyaga",
+      "slug": "nyamiyaga"
+    },
+    "code": {
+      "id": "RW4513",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.687",
+      "lon": "30.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4514",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyankenke",
+      "en": "Nyankenke",
+      "slug": "nyankenke"
+    },
+    "code": {
+      "id": "RW4514",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.592",
+      "lon": "30.004"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4515",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rubaya",
+      "en": "Rubaya",
+      "slug": "rubaya"
+    },
+    "code": {
+      "id": "RW4515",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.463",
+      "lon": "29.994"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4516",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukomo",
+      "en": "Rukomo",
+      "slug": "rukomo"
+    },
+    "code": {
+      "id": "RW4516",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.368",
+      "lon": "30.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4517",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rushaki",
+      "en": "Rushaki",
+      "slug": "rushaki"
+    },
+    "code": {
+      "id": "RW4517",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.473",
+      "lon": "30.107"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4518",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rutare",
+      "en": "Rutare",
+      "slug": "rutare"
+    },
+    "code": {
+      "id": "RW4518",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.739",
+      "lon": "30.16"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4519",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruvune",
+      "en": "Ruvune",
+      "slug": "ruvune"
+    },
+    "code": {
+      "id": "RW4519",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.64",
+      "lon": "30.187"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4520",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwamiko",
+      "en": "Rwamiko",
+      "slug": "rwamiko"
+    },
+    "code": {
+      "id": "RW4520",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.764",
+      "lon": "30.191"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4521",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shangasha",
+      "en": "Shangasha",
+      "slug": "shangasha"
+    },
+    "code": {
+      "id": "RW4521",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW45",
+      "level": 2,
+      "name": {
+        "local": "Gicumbi",
+        "en": "Gicumbi",
+        "slug": "gicumbi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW45",
+        "level": 2,
+        "name": {
+          "local": "Gicumbi",
+          "en": "Gicumbi",
+          "slug": "gicumbi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.529",
+      "lon": "30.078"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

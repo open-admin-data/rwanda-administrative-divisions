@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RW5701",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashora",
+      "en": "Gashora",
+      "slug": "gashora"
+    },
+    "code": {
+      "id": "RW5701",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.236",
+      "lon": "30.245"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5702",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Juru",
+      "en": "Juru",
+      "slug": "juru"
+    },
+    "code": {
+      "id": "RW5702",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.109",
+      "lon": "30.218"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5703",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kamabuye",
+      "en": "Kamabuye",
+      "slug": "kamabuye"
+    },
+    "code": {
+      "id": "RW5703",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.377",
+      "lon": "30.136"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5704",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mareba",
+      "en": "Mareba",
+      "slug": "mareba"
+    },
+    "code": {
+      "id": "RW5704",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.263",
+      "lon": "30.067"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5705",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mayange",
+      "en": "Mayange",
+      "slug": "mayange"
+    },
+    "code": {
+      "id": "RW5705",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.248",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5706",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musenyi",
+      "en": "Musenyi",
+      "slug": "musenyi"
+    },
+    "code": {
+      "id": "RW5706",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.176",
+      "lon": "30.038"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5707",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mwogo",
+      "en": "Mwogo",
+      "slug": "mwogo"
+    },
+    "code": {
+      "id": "RW5707",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.072",
+      "lon": "30.148"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5708",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngeruka",
+      "en": "Ngeruka",
+      "slug": "ngeruka"
+    },
+    "code": {
+      "id": "RW5708",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.32",
+      "lon": "30.094"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5709",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ntarama",
+      "en": "Ntarama",
+      "slug": "ntarama"
+    },
+    "code": {
+      "id": "RW5709",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.097",
+      "lon": "30.061"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5710",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamata",
+      "en": "Nyamata",
+      "slug": "nyamata"
+    },
+    "code": {
+      "id": "RW5710",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.141",
+      "lon": "30.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5711",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarugenge",
+      "en": "Nyarugenge",
+      "slug": "nyarugenge"
+    },
+    "code": {
+      "id": "RW5711",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.303",
+      "lon": "29.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5712",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rilima",
+      "en": "Rilima",
+      "slug": "rilima"
+    },
+    "code": {
+      "id": "RW5712",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.171",
+      "lon": "30.207"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5713",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruhuha",
+      "en": "Ruhuha",
+      "slug": "ruhuha"
+    },
+    "code": {
+      "id": "RW5713",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.319",
+      "lon": "30.059"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5714",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rweru",
+      "en": "Rweru",
+      "slug": "rweru"
+    },
+    "code": {
+      "id": "RW5714",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.293",
+      "lon": "30.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5715",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shyara",
+      "en": "Shyara",
+      "slug": "shyara"
+    },
+    "code": {
+      "id": "RW5715",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW57",
+      "level": 2,
+      "name": {
+        "local": "Bugesera",
+        "en": "Bugesera",
+        "slug": "bugesera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW57",
+        "level": 2,
+        "name": {
+          "local": "Bugesera",
+          "en": "Bugesera",
+          "slug": "bugesera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.255",
+      "lon": "29.998"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

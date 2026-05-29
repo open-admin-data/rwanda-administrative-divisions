@@ -1,0 +1,47 @@
+{
+  "id": "RW45",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gicumbi",
+    "en": "Gicumbi",
+    "slug": "gicumbi"
+  },
+  "code": {
+    "id": "RW45",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW4",
+    "level": 1,
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 21
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.619",
+    "lon": "30.11"
+  },
+  "metadata": {},
+  "source": {}
+}

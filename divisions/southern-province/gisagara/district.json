@@ -1,0 +1,47 @@
+{
+  "id": "RW22",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gisagara",
+    "en": "Gisagara",
+    "slug": "gisagara"
+  },
+  "code": {
+    "id": "RW22",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 13
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.608",
+    "lon": "29.834"
+  },
+  "metadata": {},
+  "source": {}
+}

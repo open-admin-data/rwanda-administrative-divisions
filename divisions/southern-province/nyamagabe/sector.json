@@ -1,0 +1,920 @@
+[
+  {
+    "id": "RW2501",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Buruhukiro",
+      "en": "Buruhukiro",
+      "slug": "buruhukiro"
+    },
+    "code": {
+      "id": "RW2501",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.445",
+      "lon": "29.365"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2502",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyanika",
+      "en": "Cyanika",
+      "slug": "cyanika"
+    },
+    "code": {
+      "id": "RW2502",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.376",
+      "lon": "29.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2503",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gasaka",
+      "en": "Gasaka",
+      "slug": "gasaka"
+    },
+    "code": {
+      "id": "RW2503",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.467",
+      "lon": "29.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2504",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatare",
+      "en": "Gatare",
+      "slug": "gatare"
+    },
+    "code": {
+      "id": "RW2504",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.372",
+      "lon": "29.378"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2505",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kaduha",
+      "en": "Kaduha",
+      "slug": "kaduha"
+    },
+    "code": {
+      "id": "RW2505",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.346",
+      "lon": "29.527"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2506",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kamegeri",
+      "en": "Kamegeri",
+      "slug": "kamegeri"
+    },
+    "code": {
+      "id": "RW2506",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.522",
+      "lon": "29.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2507",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibirizi",
+      "en": "Kibirizi",
+      "slug": "kibirizi"
+    },
+    "code": {
+      "id": "RW2507",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.444",
+      "lon": "29.526"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2508",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibumbwe",
+      "en": "Kibumbwe",
+      "slug": "kibumbwe"
+    },
+    "code": {
+      "id": "RW2508",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.402",
+      "lon": "29.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2509",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kitabi",
+      "en": "Kitabi",
+      "slug": "kitabi"
+    },
+    "code": {
+      "id": "RW2509",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.55",
+      "lon": "29.407"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2510",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mbazi",
+      "en": "Mbazi",
+      "slug": "mbazi"
+    },
+    "code": {
+      "id": "RW2510",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.375",
+      "lon": "29.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2511",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mugano",
+      "en": "Mugano",
+      "slug": "mugano"
+    },
+    "code": {
+      "id": "RW2511",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.279",
+      "lon": "29.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2512",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musange",
+      "en": "Musange",
+      "slug": "musange"
+    },
+    "code": {
+      "id": "RW2512",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.265",
+      "lon": "29.574"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2513",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musebeya",
+      "en": "Musebeya",
+      "slug": "musebeya"
+    },
+    "code": {
+      "id": "RW2513",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.393",
+      "lon": "29.47"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2514",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mushubi",
+      "en": "Mushubi",
+      "slug": "mushubi"
+    },
+    "code": {
+      "id": "RW2514",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.311",
+      "lon": "29.448"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2515",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nkomane",
+      "en": "Nkomane",
+      "slug": "nkomane"
+    },
+    "code": {
+      "id": "RW2515",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.314",
+      "lon": "29.381"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2516",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Tare",
+      "en": "Tare",
+      "slug": "tare"
+    },
+    "code": {
+      "id": "RW2516",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.523",
+      "lon": "29.509"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2517",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Uwinkingi",
+      "en": "Uwinkingi",
+      "slug": "uwinkingi"
+    },
+    "code": {
+      "id": "RW2517",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW25",
+      "level": 2,
+      "name": {
+        "local": "Nyamagabe",
+        "en": "Nyamagabe",
+        "slug": "nyamagabe"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW25",
+        "level": 2,
+        "name": {
+          "local": "Nyamagabe",
+          "en": "Nyamagabe",
+          "slug": "nyamagabe"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.49",
+      "lon": "29.399"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

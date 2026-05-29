@@ -1,0 +1,164 @@
+# Kigali City — Rwanda Administrative Divisions
+
+> 3 districts, 35 sectors
+> Code: RW1
+> Coordinates: -1.957, 30.103
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Gasabo
+
+Code: RW12, Coordinates: -1.884, 30.133
+Sectors: 15
+
+#### Bumbogo
+
+Code: RW1201, Coordinates: -1.885, 30.154
+
+#### Gatsata
+
+Code: RW1202, Coordinates: -1.923, 30.043
+
+#### Gikomero
+
+Code: RW1203, Coordinates: -1.872, 30.226
+
+#### Gisozi
+
+Code: RW1204, Coordinates: -1.918, 30.063
+
+#### Jabana
+
+Code: RW1205, Coordinates: -1.866, 30.064
+
+#### Jali
+
+Code: RW1206, Coordinates: -1.888, 30.02
+
+#### Kacyiru
+
+Code: RW1207, Coordinates: -1.938, 30.079
+
+#### Kimihurura
+
+Code: RW1208, Coordinates: -1.954, 30.087
+
+#### Kimironko
+
+Code: RW1209, Coordinates: -1.94, 30.122
+
+#### Kinyinya
+
+Code: RW1210, Coordinates: -1.911, 30.093
+
+#### Ndera
+
+Code: RW1211, Coordinates: -1.924, 30.184
+
+#### Nduba
+
+Code: RW1212, Coordinates: -1.851, 30.108
+
+#### Remera
+
+Code: RW1213, Coordinates: -2.093, 30.529
+
+#### Rusororo
+
+Code: RW1214, Coordinates: -1.941, 30.23
+
+#### Rutunga
+
+Code: RW1215, Coordinates: -1.824, 30.174
+
+### Kicukiro
+
+Code: RW13, Coordinates: -2.016, 30.143
+Sectors: 10
+
+#### Gahanga
+
+Code: RW1301, Coordinates: -2.031, 30.116
+
+#### Gatenga
+
+Code: RW1302, Coordinates: -2, 30.084
+
+#### Gikondo
+
+Code: RW1303, Coordinates: -1.975, 30.078
+
+#### Kagarama
+
+Code: RW1304, Coordinates: -1.998, 30.113
+
+#### Kanombe
+
+Code: RW1305, Coordinates: -1.998, 30.142
+
+#### Kicukiro
+
+Code: RW1306, Coordinates: -1.973, 30.096
+
+#### Kigarama
+
+Code: RW1307, Coordinates: -2.351, 30.705
+
+#### Masaka
+
+Code: RW1308, Coordinates: -2.03, 30.199
+
+#### Niboye
+
+Code: RW1309, Coordinates: -1.976, 30.115
+
+#### Nyarugunga
+
+Code: RW1310, Coordinates: -1.977, 30.152
+
+### Nyarugenge
+
+Code: RW11, Coordinates: -1.971, 30.032
+Sectors: 10
+
+#### Gitega
+
+Code: RW1101, Coordinates: -1.953, 30.053
+
+#### Kanyinya
+
+Code: RW1102, Coordinates: -1.909, 30.006
+
+#### Kigali
+
+Code: RW1103, Coordinates: -1.981, 30.017
+
+#### Kimisagara
+
+Code: RW1104, Coordinates: -1.951, 30.047
+
+#### Mageregere
+
+Code: RW1105, Coordinates: -2.039, 30.035
+
+#### Muhima
+
+Code: RW1106, Coordinates: -1.945, 30.06
+
+#### Nyakabanda
+
+Code: RW1107, Coordinates: -1.97, 30.046
+
+#### Nyamirambo
+
+Code: RW1108, Coordinates: -1.994, 30.046
+
+#### Nyarugenge
+
+Code: RW1109, Coordinates: -2.303, 29.999
+
+#### Rwezamenyo
+
+Code: RW1110, Coordinates: -1.969, 30.053
+

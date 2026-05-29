@@ -1,0 +1,47 @@
+{
+  "id": "RW25",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nyamagabe",
+    "en": "Nyamagabe",
+    "slug": "nyamagabe"
+  },
+  "code": {
+    "id": "RW25",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.4",
+    "lon": "29.465"
+  },
+  "metadata": {},
+  "source": {}
+}

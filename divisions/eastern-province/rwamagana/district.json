@@ -1,0 +1,47 @@
+{
+  "id": "RW51",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rwamagana",
+    "en": "Rwamagana",
+    "slug": "rwamagana"
+  },
+  "code": {
+    "id": "RW51",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW5",
+    "level": 1,
+    "name": {
+      "local": "Eastern Province",
+      "en": "Eastern Province",
+      "slug": "eastern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.979",
+    "lon": "30.355"
+  },
+  "metadata": {},
+  "source": {}
+}

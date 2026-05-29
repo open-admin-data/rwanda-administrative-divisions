@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW5401",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gahini",
+      "en": "Gahini",
+      "slug": "gahini"
+    },
+    "code": {
+      "id": "RW5401",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.766",
+      "lon": "30.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5402",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabare",
+      "en": "Kabare",
+      "slug": "kabare"
+    },
+    "code": {
+      "id": "RW5402",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.023",
+      "lon": "30.659"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5403",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabarondo",
+      "en": "Kabarondo",
+      "slug": "kabarondo"
+    },
+    "code": {
+      "id": "RW5403",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.014",
+      "lon": "30.542"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5404",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukarange",
+      "en": "Mukarange",
+      "slug": "mukarange"
+    },
+    "code": {
+      "id": "RW5404",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.9",
+      "lon": "30.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5405",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murama",
+      "en": "Murama",
+      "slug": "murama"
+    },
+    "code": {
+      "id": "RW5405",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.225",
+      "lon": "30.564"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5406",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murundi",
+      "en": "Murundi",
+      "slug": "murundi"
+    },
+    "code": {
+      "id": "RW5406",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.702",
+      "lon": "30.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5407",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mwiri",
+      "en": "Mwiri",
+      "slug": "mwiri"
+    },
+    "code": {
+      "id": "RW5407",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.847",
+      "lon": "30.681"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5408",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ndego",
+      "en": "Ndego",
+      "slug": "ndego"
+    },
+    "code": {
+      "id": "RW5408",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.991",
+      "lon": "30.746"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5409",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamirama",
+      "en": "Nyamirama",
+      "slug": "nyamirama"
+    },
+    "code": {
+      "id": "RW5409",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.957",
+      "lon": "30.528"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5410",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukara",
+      "en": "Rukara",
+      "slug": "rukara"
+    },
+    "code": {
+      "id": "RW5410",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.79",
+      "lon": "30.471"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5411",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruramira",
+      "en": "Ruramira",
+      "slug": "ruramira"
+    },
+    "code": {
+      "id": "RW5411",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.006",
+      "lon": "30.5"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5412",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwinkwavu",
+      "en": "Rwinkwavu",
+      "slug": "rwinkwavu"
+    },
+    "code": {
+      "id": "RW5412",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW54",
+      "level": 2,
+      "name": {
+        "local": "Kayonza",
+        "en": "Kayonza",
+        "slug": "kayonza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW54",
+        "level": 2,
+        "name": {
+          "local": "Kayonza",
+          "en": "Kayonza",
+          "slug": "kayonza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.947",
+      "lon": "30.62"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

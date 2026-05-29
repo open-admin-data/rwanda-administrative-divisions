@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW5101",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Fumbwe",
+      "en": "Fumbwe",
+      "slug": "fumbwe"
+    },
+    "code": {
+      "id": "RW5101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.862",
+      "lon": "30.285"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5102",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gahengeri",
+      "en": "Gahengeri",
+      "slug": "gahengeri"
+    },
+    "code": {
+      "id": "RW5102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.948",
+      "lon": "30.306"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5103",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gishali",
+      "en": "Gishali",
+      "slug": "gishali"
+    },
+    "code": {
+      "id": "RW5103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.899",
+      "lon": "30.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5104",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karenge",
+      "en": "Karenge",
+      "slug": "karenge"
+    },
+    "code": {
+      "id": "RW5104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.086",
+      "lon": "30.31"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5105",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigabiro",
+      "en": "Kigabiro",
+      "slug": "kigabiro"
+    },
+    "code": {
+      "id": "RW5105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.988",
+      "lon": "30.442"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5106",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhazi",
+      "en": "Muhazi",
+      "slug": "muhazi"
+    },
+    "code": {
+      "id": "RW5106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.902",
+      "lon": "30.451"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5107",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Munyaga",
+      "en": "Munyaga",
+      "slug": "munyaga"
+    },
+    "code": {
+      "id": "RW5107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.035",
+      "lon": "30.455"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5108",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Munyiginya",
+      "en": "Munyiginya",
+      "slug": "munyiginya"
+    },
+    "code": {
+      "id": "RW5108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.915",
+      "lon": "30.373"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5109",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musha",
+      "en": "Musha",
+      "slug": "musha"
+    },
+    "code": {
+      "id": "RW5109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.909",
+      "lon": "30.33"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5110",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muyumbu",
+      "en": "Muyumbu",
+      "slug": "muyumbu"
+    },
+    "code": {
+      "id": "RW5110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.997",
+      "lon": "30.267"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5111",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mwulire",
+      "en": "Mwulire",
+      "slug": "mwulire"
+    },
+    "code": {
+      "id": "RW5111",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.98",
+      "lon": "30.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5112",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyakaliro",
+      "en": "Nyakaliro",
+      "slug": "nyakaliro"
+    },
+    "code": {
+      "id": "RW5112",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.048",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5113",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nzige",
+      "en": "Nzige",
+      "slug": "nzige"
+    },
+    "code": {
+      "id": "RW5113",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.029",
+      "lon": "30.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5114",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rubona",
+      "en": "Rubona",
+      "slug": "rubona"
+    },
+    "code": {
+      "id": "RW5114",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW51",
+      "level": 2,
+      "name": {
+        "local": "Rwamagana",
+        "en": "Rwamagana",
+        "slug": "rwamagana"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW51",
+        "level": 2,
+        "name": {
+          "local": "Rwamagana",
+          "en": "Rwamagana",
+          "slug": "rwamagana"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.04",
+      "lon": "30.399"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

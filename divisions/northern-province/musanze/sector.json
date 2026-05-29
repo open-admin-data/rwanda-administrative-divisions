@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RW4301",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busogo",
+      "en": "Busogo",
+      "slug": "busogo"
+    },
+    "code": {
+      "id": "RW4301",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.556",
+      "lon": "29.553"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4302",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyuve",
+      "en": "Cyuve",
+      "slug": "cyuve"
+    },
+    "code": {
+      "id": "RW4302",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.475",
+      "lon": "29.656"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4303",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gacaca",
+      "en": "Gacaca",
+      "slug": "gacaca"
+    },
+    "code": {
+      "id": "RW4303",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.498",
+      "lon": "29.699"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4304",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashaki",
+      "en": "Gashaki",
+      "slug": "gashaki"
+    },
+    "code": {
+      "id": "RW4304",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.534",
+      "lon": "29.747"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4305",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gataraga",
+      "en": "Gataraga",
+      "slug": "gataraga"
+    },
+    "code": {
+      "id": "RW4305",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.538",
+      "lon": "29.517"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4306",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kimonyi",
+      "en": "Kimonyi",
+      "slug": "kimonyi"
+    },
+    "code": {
+      "id": "RW4306",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.532",
+      "lon": "29.594"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4307",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinigi",
+      "en": "Kinigi",
+      "slug": "kinigi"
+    },
+    "code": {
+      "id": "RW4307",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.434",
+      "lon": "29.544"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4308",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhoza",
+      "en": "Muhoza",
+      "slug": "muhoza"
+    },
+    "code": {
+      "id": "RW4308",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.514",
+      "lon": "29.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4309",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muko",
+      "en": "Muko",
+      "slug": "muko"
+    },
+    "code": {
+      "id": "RW4309",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.713",
+      "lon": "30.219"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4310",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musanze",
+      "en": "Musanze",
+      "slug": "musanze"
+    },
+    "code": {
+      "id": "RW4310",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.477",
+      "lon": "29.578"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4311",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nkotsi",
+      "en": "Nkotsi",
+      "slug": "nkotsi"
+    },
+    "code": {
+      "id": "RW4311",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.574",
+      "lon": "29.618"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4312",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyange",
+      "en": "Nyange",
+      "slug": "nyange"
+    },
+    "code": {
+      "id": "RW4312",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.433",
+      "lon": "29.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4313",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Remera",
+      "en": "Remera",
+      "slug": "remera"
+    },
+    "code": {
+      "id": "RW4313",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.093",
+      "lon": "30.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4314",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwaza",
+      "en": "Rwaza",
+      "slug": "rwaza"
+    },
+    "code": {
+      "id": "RW4314",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.563",
+      "lon": "29.671"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4315",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shingiro",
+      "en": "Shingiro",
+      "slug": "shingiro"
+    },
+    "code": {
+      "id": "RW4315",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW43",
+      "level": 2,
+      "name": {
+        "local": "Musanze",
+        "en": "Musanze",
+        "slug": "musanze"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW43",
+        "level": 2,
+        "name": {
+          "local": "Musanze",
+          "en": "Musanze",
+          "slug": "musanze"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.498",
+      "lon": "29.517"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

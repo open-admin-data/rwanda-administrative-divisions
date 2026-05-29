@@ -1,0 +1,47 @@
+{
+  "id": "RW21",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nyanza",
+    "en": "Nyanza",
+    "slug": "nyanza"
+  },
+  "code": {
+    "id": "RW21",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.344",
+    "lon": "29.783"
+  },
+  "metadata": {},
+  "source": {}
+}

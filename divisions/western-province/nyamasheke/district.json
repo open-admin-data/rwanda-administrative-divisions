@@ -1,0 +1,47 @@
+{
+  "id": "RW37",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nyamasheke",
+    "en": "Nyamasheke",
+    "slug": "nyamasheke"
+  },
+  "code": {
+    "id": "RW37",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW3",
+    "level": 1,
+    "name": {
+      "local": "Western Province",
+      "en": "Western Province",
+      "slug": "western-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.358",
+    "lon": "29.153"
+  },
+  "metadata": {},
+  "source": {}
+}

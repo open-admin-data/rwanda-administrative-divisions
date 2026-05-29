@@ -1,0 +1,30 @@
+{
+  "id": "RW2",
+  "level": 1,
+  "level_name": {
+    "local": "Intara",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Southern Province",
+    "en": "Southern Province",
+    "slug": "southern-province"
+  },
+  "code": {
+    "id": "RW2",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 8,
+    "sector": 101
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.286",
+    "lon": "29.643"
+  },
+  "metadata": {},
+  "source": {}
+}

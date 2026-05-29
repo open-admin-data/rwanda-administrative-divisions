@@ -1,0 +1,47 @@
+{
+  "id": "RW41",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rulindo",
+    "en": "Rulindo",
+    "slug": "rulindo"
+  },
+  "code": {
+    "id": "RW41",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW4",
+    "level": 1,
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.752",
+    "lon": "29.999"
+  },
+  "metadata": {},
+  "source": {}
+}

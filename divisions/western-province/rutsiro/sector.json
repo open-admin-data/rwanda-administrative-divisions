@@ -1,0 +1,704 @@
+[
+  {
+    "id": "RW3201",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Boneza",
+      "en": "Boneza",
+      "slug": "boneza"
+    },
+    "code": {
+      "id": "RW3201",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.905",
+      "lon": "29.236"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3202",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gihango",
+      "en": "Gihango",
+      "slug": "gihango"
+    },
+    "code": {
+      "id": "RW3202",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.96",
+      "lon": "29.376"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3203",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigeyo",
+      "en": "Kigeyo",
+      "slug": "kigeyo"
+    },
+    "code": {
+      "id": "RW3203",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.822",
+      "lon": "29.323"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3204",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kivumu",
+      "en": "Kivumu",
+      "slug": "kivumu"
+    },
+    "code": {
+      "id": "RW3204",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.776",
+      "lon": "29.301"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3205",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Manihira",
+      "en": "Manihira",
+      "slug": "manihira"
+    },
+    "code": {
+      "id": "RW3205",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.938",
+      "lon": "29.434"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3206",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukura",
+      "en": "Mukura",
+      "slug": "mukura"
+    },
+    "code": {
+      "id": "RW3206",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.017",
+      "lon": "29.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3207",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murunda",
+      "en": "Murunda",
+      "slug": "murunda"
+    },
+    "code": {
+      "id": "RW3207",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.872",
+      "lon": "29.416"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3208",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musasa",
+      "en": "Musasa",
+      "slug": "musasa"
+    },
+    "code": {
+      "id": "RW3208",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.942",
+      "lon": "29.337"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3209",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mushonyi",
+      "en": "Mushonyi",
+      "slug": "mushonyi"
+    },
+    "code": {
+      "id": "RW3209",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.867",
+      "lon": "29.324"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3210",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mushubati",
+      "en": "Mushubati",
+      "slug": "mushubati"
+    },
+    "code": {
+      "id": "RW3210",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.994",
+      "lon": "29.385"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3211",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyabirasi",
+      "en": "Nyabirasi",
+      "slug": "nyabirasi"
+    },
+    "code": {
+      "id": "RW3211",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.779",
+      "lon": "29.379"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3212",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruhango",
+      "en": "Ruhango",
+      "slug": "ruhango"
+    },
+    "code": {
+      "id": "RW3212",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.855",
+      "lon": "29.388"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3213",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusebeya",
+      "en": "Rusebeya",
+      "slug": "rusebeya"
+    },
+    "code": {
+      "id": "RW3213",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW32",
+      "level": 2,
+      "name": {
+        "local": "Rutsiro",
+        "en": "Rutsiro",
+        "slug": "rutsiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW32",
+        "level": 2,
+        "name": {
+          "local": "Rutsiro",
+          "en": "Rutsiro",
+          "slug": "rutsiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.926",
+      "lon": "29.486"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

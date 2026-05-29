@@ -1,0 +1,237 @@
+[
+  {
+    "id": "RW44",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Burera",
+      "en": "Burera",
+      "slug": "burera"
+    },
+    "code": {
+      "id": "RW44",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.461",
+      "lon": "29.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW42",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gakenke",
+      "en": "Gakenke",
+      "slug": "gakenke"
+    },
+    "code": {
+      "id": "RW42",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 19
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.711",
+      "lon": "29.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW45",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gicumbi",
+      "en": "Gicumbi",
+      "slug": "gicumbi"
+    },
+    "code": {
+      "id": "RW45",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 21
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.619",
+      "lon": "30.11"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW43",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Musanze",
+      "en": "Musanze",
+      "slug": "musanze"
+    },
+    "code": {
+      "id": "RW43",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.492",
+      "lon": "29.608"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW41",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rulindo",
+      "en": "Rulindo",
+      "slug": "rulindo"
+    },
+    "code": {
+      "id": "RW41",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.752",
+      "lon": "29.999"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

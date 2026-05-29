@@ -1,0 +1,704 @@
+[
+  {
+    "id": "RW3101",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bwishyura",
+      "en": "Bwishyura",
+      "slug": "bwishyura"
+    },
+    "code": {
+      "id": "RW3101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.084",
+      "lon": "29.371"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3102",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashari",
+      "en": "Gashari",
+      "slug": "gashari"
+    },
+    "code": {
+      "id": "RW3102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.153",
+      "lon": "29.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3103",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gishyita",
+      "en": "Gishyita",
+      "slug": "gishyita"
+    },
+    "code": {
+      "id": "RW3103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.145",
+      "lon": "29.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3104",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gitesi",
+      "en": "Gitesi",
+      "slug": "gitesi"
+    },
+    "code": {
+      "id": "RW3104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.129",
+      "lon": "29.423"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3105",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mubuga",
+      "en": "Mubuga",
+      "slug": "mubuga"
+    },
+    "code": {
+      "id": "RW3105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.117",
+      "lon": "29.317"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3106",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murambi",
+      "en": "Murambi",
+      "slug": "murambi"
+    },
+    "code": {
+      "id": "RW3106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.815",
+      "lon": "30.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3107",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murundi",
+      "en": "Murundi",
+      "slug": "murundi"
+    },
+    "code": {
+      "id": "RW3107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.702",
+      "lon": "30.641"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3108",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mutuntu",
+      "en": "Mutuntu",
+      "slug": "mutuntu"
+    },
+    "code": {
+      "id": "RW3108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.236",
+      "lon": "29.415"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3109",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rubengera",
+      "en": "Rubengera",
+      "slug": "rubengera"
+    },
+    "code": {
+      "id": "RW3109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.059",
+      "lon": "29.417"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3110",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugabano",
+      "en": "Rugabano",
+      "slug": "rugabano"
+    },
+    "code": {
+      "id": "RW3110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.102",
+      "lon": "29.503"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3111",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruganda",
+      "en": "Ruganda",
+      "slug": "ruganda"
+    },
+    "code": {
+      "id": "RW3111",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.205",
+      "lon": "29.485"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3112",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwankuba",
+      "en": "Rwankuba",
+      "slug": "rwankuba"
+    },
+    "code": {
+      "id": "RW3112",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.164",
+      "lon": "29.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3113",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Twumba",
+      "en": "Twumba",
+      "slug": "twumba"
+    },
+    "code": {
+      "id": "RW3113",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW31",
+      "level": 2,
+      "name": {
+        "local": "Karongi",
+        "en": "Karongi",
+        "slug": "karongi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW31",
+        "level": 2,
+        "name": {
+          "local": "Karongi",
+          "en": "Karongi",
+          "slug": "karongi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.255",
+      "lon": "29.358"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

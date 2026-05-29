@@ -1,0 +1,30 @@
+{
+  "id": "RW4",
+  "level": 1,
+  "level_name": {
+    "local": "Intara",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Northern Province",
+    "en": "Northern Province",
+    "slug": "northern-province"
+  },
+  "code": {
+    "id": "RW4",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 5,
+    "sector": 89
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.611",
+    "lon": "29.863"
+  },
+  "metadata": {},
+  "source": {}
+}

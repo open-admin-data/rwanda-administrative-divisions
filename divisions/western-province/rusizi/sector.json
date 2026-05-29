@@ -1,0 +1,974 @@
+[
+  {
+    "id": "RW3601",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bugarama",
+      "en": "Bugarama",
+      "slug": "bugarama"
+    },
+    "code": {
+      "id": "RW3601",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.712",
+      "lon": "29.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3602",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Butare",
+      "en": "Butare",
+      "slug": "butare"
+    },
+    "code": {
+      "id": "RW3602",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.542",
+      "lon": "29.177"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3603",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bweyeye",
+      "en": "Bweyeye",
+      "slug": "bweyeye"
+    },
+    "code": {
+      "id": "RW3603",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.585",
+      "lon": "29.26"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3604",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashonga",
+      "en": "Gashonga",
+      "slug": "gashonga"
+    },
+    "code": {
+      "id": "RW3604",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.597",
+      "lon": "28.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3605",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Giheke",
+      "en": "Giheke",
+      "slug": "giheke"
+    },
+    "code": {
+      "id": "RW3605",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.458",
+      "lon": "28.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3606",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gihundwe",
+      "en": "Gihundwe",
+      "slug": "gihundwe"
+    },
+    "code": {
+      "id": "RW3606",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.459",
+      "lon": "28.917"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3607",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gikundamvura",
+      "en": "Gikundamvura",
+      "slug": "gikundamvura"
+    },
+    "code": {
+      "id": "RW3607",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.633",
+      "lon": "29.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3608",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gitambi",
+      "en": "Gitambi",
+      "slug": "gitambi"
+    },
+    "code": {
+      "id": "RW3608",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.596",
+      "lon": "28.988"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3609",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kamembe",
+      "en": "Kamembe",
+      "slug": "kamembe"
+    },
+    "code": {
+      "id": "RW3609",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.486",
+      "lon": "28.915"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3610",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muganza",
+      "en": "Muganza",
+      "slug": "muganza"
+    },
+    "code": {
+      "id": "RW3610",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.642",
+      "lon": "29.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3611",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mururu",
+      "en": "Mururu",
+      "slug": "mururu"
+    },
+    "code": {
+      "id": "RW3611",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.524",
+      "lon": "28.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3612",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nkanka",
+      "en": "Nkanka",
+      "slug": "nkanka"
+    },
+    "code": {
+      "id": "RW3612",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.409",
+      "lon": "28.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3613",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nkombo",
+      "en": "Nkombo",
+      "slug": "nkombo"
+    },
+    "code": {
+      "id": "RW3613",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.404",
+      "lon": "28.91"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3614",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nkungu",
+      "en": "Nkungu",
+      "slug": "nkungu"
+    },
+    "code": {
+      "id": "RW3614",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.531",
+      "lon": "28.981"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3615",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyakabuye",
+      "en": "Nyakabuye",
+      "slug": "nyakabuye"
+    },
+    "code": {
+      "id": "RW3615",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.567",
+      "lon": "29.03"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3616",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyakarenzo",
+      "en": "Nyakarenzo",
+      "slug": "nyakarenzo"
+    },
+    "code": {
+      "id": "RW3616",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.548",
+      "lon": "28.93"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3617",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nzahaha",
+      "en": "Nzahaha",
+      "slug": "nzahaha"
+    },
+    "code": {
+      "id": "RW3617",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.662",
+      "lon": "28.952"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3618",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwimbogo",
+      "en": "Rwimbogo",
+      "slug": "rwimbogo"
+    },
+    "code": {
+      "id": "RW3618",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW36",
+      "level": 2,
+      "name": {
+        "local": "Rusizi",
+        "en": "Rusizi",
+        "slug": "rusizi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW36",
+        "level": 2,
+        "name": {
+          "local": "Rusizi",
+          "en": "Rusizi",
+          "slug": "rusizi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.566",
+      "lon": "30.611"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

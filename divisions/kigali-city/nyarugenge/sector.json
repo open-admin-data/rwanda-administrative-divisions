@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RW1101",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gitega",
+      "en": "Gitega",
+      "slug": "gitega"
+    },
+    "code": {
+      "id": "RW1101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.953",
+      "lon": "30.053"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1102",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kanyinya",
+      "en": "Kanyinya",
+      "slug": "kanyinya"
+    },
+    "code": {
+      "id": "RW1102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.909",
+      "lon": "30.006"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1103",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigali",
+      "en": "Kigali",
+      "slug": "kigali"
+    },
+    "code": {
+      "id": "RW1103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.981",
+      "lon": "30.017"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1104",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kimisagara",
+      "en": "Kimisagara",
+      "slug": "kimisagara"
+    },
+    "code": {
+      "id": "RW1104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.951",
+      "lon": "30.047"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1105",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mageregere",
+      "en": "Mageregere",
+      "slug": "mageregere"
+    },
+    "code": {
+      "id": "RW1105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.039",
+      "lon": "30.035"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1106",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhima",
+      "en": "Muhima",
+      "slug": "muhima"
+    },
+    "code": {
+      "id": "RW1106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.945",
+      "lon": "30.06"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1107",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyakabanda",
+      "en": "Nyakabanda",
+      "slug": "nyakabanda"
+    },
+    "code": {
+      "id": "RW1107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.97",
+      "lon": "30.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1108",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamirambo",
+      "en": "Nyamirambo",
+      "slug": "nyamirambo"
+    },
+    "code": {
+      "id": "RW1108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.994",
+      "lon": "30.046"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1109",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarugenge",
+      "en": "Nyarugenge",
+      "slug": "nyarugenge"
+    },
+    "code": {
+      "id": "RW1109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.303",
+      "lon": "29.999"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1110",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwezamenyo",
+      "en": "Rwezamenyo",
+      "slug": "rwezamenyo"
+    },
+    "code": {
+      "id": "RW1110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW11",
+      "level": 2,
+      "name": {
+        "local": "Nyarugenge",
+        "en": "Nyarugenge",
+        "slug": "nyarugenge"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW11",
+        "level": 2,
+        "name": {
+          "local": "Nyarugenge",
+          "en": "Nyarugenge",
+          "slug": "nyarugenge"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.969",
+      "lon": "30.053"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

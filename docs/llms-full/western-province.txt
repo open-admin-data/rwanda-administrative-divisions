@@ -1,0 +1,428 @@
+# Western Province — Rwanda Administrative Divisions
+
+> 7 districts, 96 sectors
+> Code: RW3
+> Coordinates: -2.125, 29.268
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Karongi
+
+Code: RW31, Coordinates: -2.174, 29.392
+Sectors: 13
+
+#### Bwishyura
+
+Code: RW3101, Coordinates: -2.084, 29.371
+
+#### Gashari
+
+Code: RW3102, Coordinates: -2.153, 29.503
+
+#### Gishyita
+
+Code: RW3103, Coordinates: -2.145, 29.288
+
+#### Gitesi
+
+Code: RW3104, Coordinates: -2.129, 29.423
+
+#### Mubuga
+
+Code: RW3105, Coordinates: -2.117, 29.317
+
+#### Murambi
+
+Code: RW3106, Coordinates: -1.815, 30.346
+
+#### Murundi
+
+Code: RW3107, Coordinates: -1.702, 30.641
+
+#### Mutuntu
+
+Code: RW3108, Coordinates: -2.236, 29.415
+
+#### Rubengera
+
+Code: RW3109, Coordinates: -2.059, 29.417
+
+#### Rugabano
+
+Code: RW3110, Coordinates: -2.102, 29.503
+
+#### Ruganda
+
+Code: RW3111, Coordinates: -2.205, 29.485
+
+#### Rwankuba
+
+Code: RW3112, Coordinates: -2.164, 29.377
+
+#### Twumba
+
+Code: RW3113, Coordinates: -2.255, 29.358
+
+### Ngororero
+
+Code: RW35, Coordinates: -1.904, 29.537
+Sectors: 13
+
+#### Bwira
+
+Code: RW3501, Coordinates: -1.947, 29.577
+
+#### Gatumba
+
+Code: RW3502, Coordinates: -1.948, 29.627
+
+#### Hindiro
+
+Code: RW3503, Coordinates: -1.795, 29.598
+
+#### Kabaya
+
+Code: RW3504, Coordinates: -1.782, 29.552
+
+#### Kageyo
+
+Code: RW3505, Coordinates: -1.664, 30.261
+
+#### Kavumu
+
+Code: RW3506, Coordinates: -1.857, 29.529
+
+#### Matyazo
+
+Code: RW3507, Coordinates: -1.765, 29.623
+
+#### Muhanda
+
+Code: RW3508, Coordinates: -1.8, 29.472
+
+#### Muhororo
+
+Code: RW3509, Coordinates: -1.896, 29.626
+
+#### Ndaro
+
+Code: RW3510, Coordinates: -1.991, 29.576
+
+#### Ngororero
+
+Code: RW3511, Coordinates: -1.822, 29.625
+
+#### Nyange
+
+Code: RW3512, Coordinates: -1.433, 29.624
+
+#### Sovu
+
+Code: RW3513, Coordinates: -1.92, 29.522
+
+### Nyabihu
+
+Code: RW34, Coordinates: -1.642, 29.51
+Sectors: 12
+
+#### Bigogwe
+
+Code: RW3401, Coordinates: -1.599, 29.427
+
+#### Jenda
+
+Code: RW3402, Coordinates: -1.571, 29.476
+
+#### Jomba
+
+Code: RW3403, Coordinates: -1.72, 29.584
+
+#### Kabatwa
+
+Code: RW3404, Coordinates: -1.557, 29.415
+
+#### Karago
+
+Code: RW3405, Coordinates: -1.645, 29.5
+
+#### Kintobo
+
+Code: RW3406, Coordinates: -1.605, 29.554
+
+#### Mukamira
+
+Code: RW3407, Coordinates: -1.57, 29.498
+
+#### Muringa
+
+Code: RW3408, Coordinates: -1.736, 29.485
+
+#### Rambura
+
+Code: RW3409, Coordinates: -1.69, 29.49
+
+#### Rugera
+
+Code: RW3410, Coordinates: -1.631, 29.607
+
+#### Rurembo
+
+Code: RW3411, Coordinates: -1.655, 29.58
+
+#### Shyira
+
+Code: RW3412, Coordinates: -1.69, 29.606
+
+### Nyamasheke
+
+Code: RW37, Coordinates: -2.358, 29.153
+Sectors: 15
+
+#### Bushekeri
+
+Code: RW3701, Coordinates: -2.434, 29.109
+
+#### Bushenge
+
+Code: RW3702, Coordinates: -2.425, 28.996
+
+#### Cyato
+
+Code: RW3703, Coordinates: -2.42, 29.258
+
+#### Gihombo
+
+Code: RW3704, Coordinates: -2.198, 29.23
+
+#### Kagano
+
+Code: RW3705, Coordinates: -2.345, 29.108
+
+#### Kanjongo
+
+Code: RW3706, Coordinates: -2.34, 29.172
+
+#### Karambi
+
+Code: RW3707, Coordinates: -2.318, 29.274
+
+#### Karengera
+
+Code: RW3708, Coordinates: -2.524, 29.059
+
+#### Kirimbi
+
+Code: RW3709, Coordinates: -2.259, 29.228
+
+#### Macuba
+
+Code: RW3710, Coordinates: -2.307, 29.189
+
+#### Mahembe
+
+Code: RW3711, Coordinates: -2.239, 29.283
+
+#### Nyabitekeri
+
+Code: RW3712, Coordinates: -2.338, 29.026
+
+#### Rangiro
+
+Code: RW3713, Coordinates: -2.425, 29.188
+
+#### Ruharambuga
+
+Code: RW3714, Coordinates: -2.468, 29.028
+
+#### Shangi
+
+Code: RW3715, Coordinates: -2.393, 29.028
+
+### Rubavu
+
+Code: RW33, Coordinates: -1.641, 29.314
+Sectors: 12
+
+#### Bugeshi
+
+Code: RW3301, Coordinates: -1.542, 29.377
+
+#### Busasamana
+
+Code: RW3302, Coordinates: -1.582, 29.328
+
+#### Cyanzarwe
+
+Code: RW3303, Coordinates: -1.637, 29.319
+
+#### Gisenyi
+
+Code: RW3304, Coordinates: -1.691, 29.259
+
+#### Kanama
+
+Code: RW3305, Coordinates: -1.708, 29.389
+
+#### Kanzenze
+
+Code: RW3306, Coordinates: -1.654, 29.389
+
+#### Mudende
+
+Code: RW3307, Coordinates: -1.597, 29.387
+
+#### Nyakiriba
+
+Code: RW3308, Coordinates: -1.673, 29.355
+
+#### Nyamyumba
+
+Code: RW3309, Coordinates: -1.74, 29.284
+
+#### Nyundo
+
+Code: RW3310, Coordinates: -1.721, 29.334
+
+#### Rubavu
+
+Code: RW3311, Coordinates: -1.655, 29.288
+
+#### Rugerero
+
+Code: RW3312, Coordinates: -1.692, 29.302
+
+### Rusizi
+
+Code: RW36, Coordinates: -2.558, 29.115
+Sectors: 18
+
+#### Bugarama
+
+Code: RW3601, Coordinates: -2.712, 29.026
+
+#### Butare
+
+Code: RW3602, Coordinates: -2.542, 29.177
+
+#### Bweyeye
+
+Code: RW3603, Coordinates: -2.585, 29.26
+
+#### Gashonga
+
+Code: RW3604, Coordinates: -2.597, 28.939
+
+#### Giheke
+
+Code: RW3605, Coordinates: -2.458, 28.956
+
+#### Gihundwe
+
+Code: RW3606, Coordinates: -2.459, 28.917
+
+#### Gikundamvura
+
+Code: RW3607, Coordinates: -2.633, 29.046
+
+#### Gitambi
+
+Code: RW3608, Coordinates: -2.596, 28.988
+
+#### Kamembe
+
+Code: RW3609, Coordinates: -2.486, 28.915
+
+#### Muganza
+
+Code: RW3610, Coordinates: -2.642, 29.02
+
+#### Mururu
+
+Code: RW3611, Coordinates: -2.524, 28.908
+
+#### Nkanka
+
+Code: RW3612, Coordinates: -2.409, 28.936
+
+#### Nkombo
+
+Code: RW3613, Coordinates: -2.404, 28.91
+
+#### Nkungu
+
+Code: RW3614, Coordinates: -2.531, 28.981
+
+#### Nyakabuye
+
+Code: RW3615, Coordinates: -2.567, 29.03
+
+#### Nyakarenzo
+
+Code: RW3616, Coordinates: -2.548, 28.93
+
+#### Nzahaha
+
+Code: RW3617, Coordinates: -2.662, 28.952
+
+#### Rwimbogo
+
+Code: RW3618, Coordinates: -1.566, 30.611
+
+### Rutsiro
+
+Code: RW32, Coordinates: -1.9, 29.346
+Sectors: 13
+
+#### Boneza
+
+Code: RW3201, Coordinates: -1.905, 29.236
+
+#### Gihango
+
+Code: RW3202, Coordinates: -1.96, 29.376
+
+#### Kigeyo
+
+Code: RW3203, Coordinates: -1.822, 29.323
+
+#### Kivumu
+
+Code: RW3204, Coordinates: -1.776, 29.301
+
+#### Manihira
+
+Code: RW3205, Coordinates: -1.938, 29.434
+
+#### Mukura
+
+Code: RW3206, Coordinates: -2.017, 29.482
+
+#### Murunda
+
+Code: RW3207, Coordinates: -1.872, 29.416
+
+#### Musasa
+
+Code: RW3208, Coordinates: -1.942, 29.337
+
+#### Mushonyi
+
+Code: RW3209, Coordinates: -1.867, 29.324
+
+#### Mushubati
+
+Code: RW3210, Coordinates: -1.994, 29.385
+
+#### Nyabirasi
+
+Code: RW3211, Coordinates: -1.779, 29.379
+
+#### Ruhango
+
+Code: RW3212, Coordinates: -1.855, 29.388
+
+#### Rusebeya
+
+Code: RW3213, Coordinates: -1.926, 29.486
+

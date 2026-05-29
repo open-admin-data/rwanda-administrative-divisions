@@ -1,0 +1,47 @@
+{
+  "id": "RW56",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Ngoma",
+    "en": "Ngoma",
+    "slug": "ngoma"
+  },
+  "code": {
+    "id": "RW56",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW5",
+    "level": 1,
+    "name": {
+      "local": "Eastern Province",
+      "en": "Eastern Province",
+      "slug": "eastern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.198",
+    "lon": "30.46"
+  },
+  "metadata": {},
+  "source": {}
+}

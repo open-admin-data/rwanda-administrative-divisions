@@ -1,0 +1,62 @@
+# Rwanda Administrative Divisions
+
+> Open dataset of Rwanda's administrative hierarchy:
+> 5 provinces, 30 districts, 416 sectors.
+> CC-BY-4.0 licensed.
+
+## Quick Reference
+
+- Total provinces: 5
+- Total districts: 30
+- Total sectors: 416
+- Coordinates: included (all levels)
+- Last updated: 2026-05-29
+- License: CC-BY-4.0
+
+## Aggregate Data Files
+
+- [All provinces (JSON)](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/all-province.json)
+- [All districts (JSON)](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/all-district.json)
+- [All sectors (JSON)](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/all-sector.json)
+- [Flat array (NDJSON)](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/all-flat.ndjson)
+- [Hierarchy tree (JSON)](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/hierarchy.json)
+- [JSON Schema](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/data/schema.json)
+
+## Browse by Province
+
+- [Kigali City](https://github.com/open-admin-data/rwanda-administrative-divisions/tree/main/divisions/kigali-city/) — 3 districts, 35 sectors
+- [Southern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/tree/main/divisions/southern-province/) — 8 districts, 101 sectors
+- [Western Province](https://github.com/open-admin-data/rwanda-administrative-divisions/tree/main/divisions/western-province/) — 7 districts, 96 sectors
+- [Northern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/tree/main/divisions/northern-province/) — 5 districts, 89 sectors
+- [Eastern Province](https://github.com/open-admin-data/rwanda-administrative-divisions/tree/main/divisions/eastern-province/) — 7 districts, 95 sectors
+
+## Per-Province Full Data
+
+- [Kigali City](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/docs/llms-full/kigali-city.txt)
+- [Southern Province](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/docs/llms-full/southern-province.txt)
+- [Western Province](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/docs/llms-full/western-province.txt)
+- [Northern Province](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/docs/llms-full/northern-province.txt)
+- [Eastern Province](https://raw.githubusercontent.com/open-admin-data/rwanda-administrative-divisions/main/docs/llms-full/eastern-province.txt)
+
+## Schema Fields
+
+- id: Unique identifier
+- level: 1 (province), 2 (district), 3 (sector)
+- name: Local and English names with URL slug
+- code: Government codes
+- parent: Reference to parent division
+- ancestors: Full chain to root
+- children_count: Count of children per level
+- zip_codes: Postal codes (where available)
+- geo: Geographic coordinates (lat/lon, WGS84, all levels)
+
+## Citation
+
+Rwanda Administrative Divisions Dataset (CC-BY-4.0)
+URL: https://github.com/open-admin-data/rwanda-administrative-divisions
+
+## Related
+
+- [ListBase](https://www.listbase.org) — Structured reference data for every country
+- [open-admin-data](https://github.com/open-admin-data) — Open admin data for ASEAN
+- [thailand-administrative-divisions](https://github.com/open-admin-data/thailand-administrative-divisions)

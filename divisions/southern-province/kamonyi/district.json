@@ -1,0 +1,47 @@
+{
+  "id": "RW28",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kamonyi",
+    "en": "Kamonyi",
+    "slug": "kamonyi"
+  },
+  "code": {
+    "id": "RW28",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.028",
+    "lon": "29.902"
+  },
+  "metadata": {},
+  "source": {}
+}

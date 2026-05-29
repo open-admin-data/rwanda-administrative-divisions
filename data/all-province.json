@@ -1,0 +1,152 @@
+[
+  {
+    "id": "RW1",
+    "level": 1,
+    "level_name": {
+      "local": "Intara",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Kigali City",
+      "en": "Kigali City",
+      "slug": "kigali-city"
+    },
+    "code": {
+      "id": "RW1",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 3,
+      "sector": 35
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.957",
+      "lon": "30.103"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2",
+    "level": 1,
+    "level_name": {
+      "local": "Intara",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    },
+    "code": {
+      "id": "RW2",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 8,
+      "sector": 101
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.286",
+      "lon": "29.643"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3",
+    "level": 1,
+    "level_name": {
+      "local": "Intara",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Western Province",
+      "en": "Western Province",
+      "slug": "western-province"
+    },
+    "code": {
+      "id": "RW3",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "sector": 96
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.125",
+      "lon": "29.268"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4",
+    "level": 1,
+    "level_name": {
+      "local": "Intara",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    },
+    "code": {
+      "id": "RW4",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 5,
+      "sector": 89
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.611",
+      "lon": "29.863"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5",
+    "level": 1,
+    "level_name": {
+      "local": "Intara",
+      "en": "Province"
+    },
+    "name": {
+      "local": "Eastern Province",
+      "en": "Eastern Province",
+      "slug": "eastern-province"
+    },
+    "code": {
+      "id": "RW5",
+      "iso": null
+    },
+    "parent": null,
+    "ancestors": [],
+    "children_count": {
+      "district": 7,
+      "sector": 95
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.743",
+      "lon": "30.429"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

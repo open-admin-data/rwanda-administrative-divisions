@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW2801",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gacurabwenge",
+      "en": "Gacurabwenge",
+      "slug": "gacurabwenge"
+    },
+    "code": {
+      "id": "RW2801",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.997",
+      "lon": "29.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2802",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karama",
+      "en": "Karama",
+      "slug": "karama"
+    },
+    "code": {
+      "id": "RW2802",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.363",
+      "lon": "30.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2803",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kayenzi",
+      "en": "Kayenzi",
+      "slug": "kayenzi"
+    },
+    "code": {
+      "id": "RW2803",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.89",
+      "lon": "29.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2804",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kayumbu",
+      "en": "Kayumbu",
+      "slug": "kayumbu"
+    },
+    "code": {
+      "id": "RW2804",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.952",
+      "lon": "29.808"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2805",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mugina",
+      "en": "Mugina",
+      "slug": "mugina"
+    },
+    "code": {
+      "id": "RW2805",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.135",
+      "lon": "29.975"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2806",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musambira",
+      "en": "Musambira",
+      "slug": "musambira"
+    },
+    "code": {
+      "id": "RW2806",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.02",
+      "lon": "29.832"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2807",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngamba",
+      "en": "Ngamba",
+      "slug": "ngamba"
+    },
+    "code": {
+      "id": "RW2807",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.881",
+      "lon": "29.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2808",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamiyaga",
+      "en": "Nyamiyaga",
+      "slug": "nyamiyaga"
+    },
+    "code": {
+      "id": "RW2808",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.687",
+      "lon": "30.147"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2809",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarubaka",
+      "en": "Nyarubaka",
+      "slug": "nyarubaka"
+    },
+    "code": {
+      "id": "RW2809",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.083",
+      "lon": "29.839"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2810",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugarika",
+      "en": "Rugarika",
+      "slug": "rugarika"
+    },
+    "code": {
+      "id": "RW2810",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.027",
+      "lon": "29.964"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2811",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukoma",
+      "en": "Rukoma",
+      "slug": "rukoma"
+    },
+    "code": {
+      "id": "RW2811",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.934",
+      "lon": "29.913"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2812",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Runda",
+      "en": "Runda",
+      "slug": "runda"
+    },
+    "code": {
+      "id": "RW2812",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW28",
+      "level": 2,
+      "name": {
+        "local": "Kamonyi",
+        "en": "Kamonyi",
+        "slug": "kamonyi"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW28",
+        "level": 2,
+        "name": {
+          "local": "Kamonyi",
+          "en": "Kamonyi",
+          "slug": "kamonyi"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.939",
+      "lon": "29.967"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

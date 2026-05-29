@@ -1,0 +1,47 @@
+{
+  "id": "RW42",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Gakenke",
+    "en": "Gakenke",
+    "slug": "gakenke"
+  },
+  "code": {
+    "id": "RW42",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW4",
+    "level": 1,
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 19
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.711",
+    "lon": "29.783"
+  },
+  "metadata": {},
+  "source": {}
+}

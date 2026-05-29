@@ -1,0 +1,920 @@
+[
+  {
+    "id": "RW4101",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Base",
+      "en": "Base",
+      "slug": "base"
+    },
+    "code": {
+      "id": "RW4101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.644",
+      "lon": "29.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4102",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Burega",
+      "en": "Burega",
+      "slug": "burega"
+    },
+    "code": {
+      "id": "RW4102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.732",
+      "lon": "30.039"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4103",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bushoki",
+      "en": "Bushoki",
+      "slug": "bushoki"
+    },
+    "code": {
+      "id": "RW4103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.709",
+      "lon": "29.908"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4104",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Buyoga",
+      "en": "Buyoga",
+      "slug": "buyoga"
+    },
+    "code": {
+      "id": "RW4104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.7",
+      "lon": "30.026"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4105",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyinzuzi",
+      "en": "Cyinzuzi",
+      "slug": "cyinzuzi"
+    },
+    "code": {
+      "id": "RW4105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.76",
+      "lon": "30.019"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4106",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyungo",
+      "en": "Cyungo",
+      "slug": "cyungo"
+    },
+    "code": {
+      "id": "RW4106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.613",
+      "lon": "29.916"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4107",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinihira",
+      "en": "Kinihira",
+      "slug": "kinihira"
+    },
+    "code": {
+      "id": "RW4107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.66",
+      "lon": "29.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4108",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kisaro",
+      "en": "Kisaro",
+      "slug": "kisaro"
+    },
+    "code": {
+      "id": "RW4108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.638",
+      "lon": "30.037"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4109",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Masoro",
+      "en": "Masoro",
+      "slug": "masoro"
+    },
+    "code": {
+      "id": "RW4109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.806",
+      "lon": "30.07"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4110",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mbogo",
+      "en": "Mbogo",
+      "slug": "mbogo"
+    },
+    "code": {
+      "id": "RW4110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.769",
+      "lon": "29.956"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4111",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murambi",
+      "en": "Murambi",
+      "slug": "murambi"
+    },
+    "code": {
+      "id": "RW4111",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.815",
+      "lon": "30.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4112",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngoma",
+      "en": "Ngoma",
+      "slug": "ngoma"
+    },
+    "code": {
+      "id": "RW4112",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.814",
+      "lon": "29.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4113",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ntarabana",
+      "en": "Ntarabana",
+      "slug": "ntarabana"
+    },
+    "code": {
+      "id": "RW4113",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.782",
+      "lon": "30.092"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4114",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukozo",
+      "en": "Rukozo",
+      "slug": "rukozo"
+    },
+    "code": {
+      "id": "RW4114",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.627",
+      "lon": "29.947"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4115",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusiga",
+      "en": "Rusiga",
+      "slug": "rusiga"
+    },
+    "code": {
+      "id": "RW4115",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.801",
+      "lon": "29.939"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4116",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shyrongi",
+      "en": "Shyrongi",
+      "slug": "shyrongi"
+    },
+    "code": {
+      "id": "RW4116",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.871",
+      "lon": "29.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4117",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Tumba",
+      "en": "Tumba",
+      "slug": "tumba"
+    },
+    "code": {
+      "id": "RW4117",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW41",
+      "level": 2,
+      "name": {
+        "local": "Rulindo",
+        "en": "Rulindo",
+        "slug": "rulindo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW41",
+        "level": 2,
+        "name": {
+          "local": "Rulindo",
+          "en": "Rulindo",
+          "slug": "rulindo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.708",
+      "lon": "29.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

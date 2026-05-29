@@ -1,0 +1,390 @@
+# Northern Province — Rwanda Administrative Divisions
+
+> 5 districts, 89 sectors
+> Code: RW4
+> Coordinates: -1.611, 29.863
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Burera
+
+Code: RW44, Coordinates: -1.461, 29.827
+Sectors: 17
+
+#### Bungwe
+
+Code: RW4401, Coordinates: -1.491, 29.97
+
+#### Butaro
+
+Code: RW4402, Coordinates: -1.397, 29.847
+
+#### Cyanika
+
+Code: RW4403, Coordinates: -1.376, 29.721
+
+#### Cyeru
+
+Code: RW4404, Coordinates: -1.513, 29.826
+
+#### Gahunga
+
+Code: RW4405, Coordinates: -1.421, 29.688
+
+#### Gatebe
+
+Code: RW4406, Coordinates: -1.542, 29.948
+
+#### Gitovu
+
+Code: RW4407, Coordinates: -1.488, 29.78
+
+#### Kagogo
+
+Code: RW4408, Coordinates: -1.381, 29.771
+
+#### Kinoni
+
+Code: RW4409, Coordinates: -1.457, 29.741
+
+#### Kinyababa
+
+Code: RW4410, Coordinates: -1.378, 29.811
+
+#### Kivuye
+
+Code: RW4411, Coordinates: -1.449, 29.906
+
+#### Nemba
+
+Code: RW4412, Coordinates: -1.573, 29.867
+
+#### Rugarama
+
+Code: RW4413, Coordinates: -1.701, 30.404
+
+#### Rugengabari
+
+Code: RW4414, Coordinates: -1.543, 29.799
+
+#### Ruhunde
+
+Code: RW4415, Coordinates: -1.562, 29.918
+
+#### Rusarabuye
+
+Code: RW4416, Coordinates: -1.461, 29.833
+
+#### Rwerere
+
+Code: RW4417, Coordinates: -1.514, 29.87
+
+### Gakenke
+
+Code: RW42, Coordinates: -1.711, 29.783
+Sectors: 19
+
+#### Busengo
+
+Code: RW4201, Coordinates: -1.634, 29.712
+
+#### Coko
+
+Code: RW4202, Coordinates: -1.781, 29.811
+
+#### Cyabingo
+
+Code: RW4203, Coordinates: -1.588, 29.696
+
+#### Gakenke
+
+Code: RW4204, Coordinates: -1.673, 29.79
+
+#### Gashenyi
+
+Code: RW4205, Coordinates: -1.639, 29.85
+
+#### Janja
+
+Code: RW4206, Coordinates: -1.666, 29.711
+
+#### Kamubuga
+
+Code: RW4207, Coordinates: -1.579, 29.799
+
+#### Karambo
+
+Code: RW4208, Coordinates: -1.629, 29.827
+
+#### Kivuruga
+
+Code: RW4209, Coordinates: -1.608, 29.739
+
+#### Mataba
+
+Code: RW4210, Coordinates: -1.723, 29.755
+
+#### Minazi
+
+Code: RW4211, Coordinates: -1.738, 29.79
+
+#### Mugunga
+
+Code: RW4212, Coordinates: -1.693, 29.655
+
+#### Muhondo
+
+Code: RW4213, Coordinates: -1.811, 29.893
+
+#### Muyongwe
+
+Code: RW4214, Coordinates: -1.736, 29.897
+
+#### Muzo
+
+Code: RW4215, Coordinates: -1.714, 29.708
+
+#### Nemba
+
+Code: RW4216, Coordinates: -1.573, 29.867
+
+#### Ruli
+
+Code: RW4217, Coordinates: -1.819, 29.836
+
+#### Rusasa
+
+Code: RW4218, Coordinates: -1.624, 29.657
+
+#### Rushashi
+
+Code: RW4219, Coordinates: -1.72, 29.848
+
+### Gicumbi
+
+Code: RW45, Coordinates: -1.619, 30.11
+Sectors: 21
+
+#### Bukure
+
+Code: RW4501, Coordinates: -1.811, 30.218
+
+#### Bwisige
+
+Code: RW4502, Coordinates: -1.557, 30.13
+
+#### Byumba
+
+Code: RW4503, Coordinates: -1.576, 30.05
+
+#### Cyumba
+
+Code: RW4504, Coordinates: -1.467, 30.011
+
+#### Giti
+
+Code: RW4505, Coordinates: -1.782, 30.235
+
+#### Kageyo
+
+Code: RW4506, Coordinates: -1.664, 30.261
+
+#### Kaniga
+
+Code: RW4507, Coordinates: -1.441, 30.049
+
+#### Manyagiro
+
+Code: RW4508, Coordinates: -1.536, 29.998
+
+#### Miyove
+
+Code: RW4509, Coordinates: -1.613, 29.981
+
+#### Mukarange
+
+Code: RW4510, Coordinates: -1.9, 30.51
+
+#### Muko
+
+Code: RW4511, Coordinates: -1.713, 30.219
+
+#### Mutete
+
+Code: RW4512, Coordinates: -1.713, 30.093
+
+#### Nyamiyaga
+
+Code: RW4513, Coordinates: -1.687, 30.147
+
+#### Nyankenke
+
+Code: RW4514, Coordinates: -1.592, 30.004
+
+#### Rubaya
+
+Code: RW4515, Coordinates: -1.463, 29.994
+
+#### Rukomo
+
+Code: RW4516, Coordinates: -1.368, 30.266
+
+#### Rushaki
+
+Code: RW4517, Coordinates: -1.473, 30.107
+
+#### Rutare
+
+Code: RW4518, Coordinates: -1.739, 30.16
+
+#### Ruvune
+
+Code: RW4519, Coordinates: -1.64, 30.187
+
+#### Rwamiko
+
+Code: RW4520, Coordinates: -1.764, 30.191
+
+#### Shangasha
+
+Code: RW4521, Coordinates: -1.529, 30.078
+
+### Musanze
+
+Code: RW43, Coordinates: -1.492, 29.608
+Sectors: 15
+
+#### Busogo
+
+Code: RW4301, Coordinates: -1.556, 29.553
+
+#### Cyuve
+
+Code: RW4302, Coordinates: -1.475, 29.656
+
+#### Gacaca
+
+Code: RW4303, Coordinates: -1.498, 29.699
+
+#### Gashaki
+
+Code: RW4304, Coordinates: -1.534, 29.747
+
+#### Gataraga
+
+Code: RW4305, Coordinates: -1.538, 29.517
+
+#### Kimonyi
+
+Code: RW4306, Coordinates: -1.532, 29.594
+
+#### Kinigi
+
+Code: RW4307, Coordinates: -1.434, 29.544
+
+#### Muhoza
+
+Code: RW4308, Coordinates: -1.514, 29.643
+
+#### Muko
+
+Code: RW4309, Coordinates: -1.713, 30.219
+
+#### Musanze
+
+Code: RW4310, Coordinates: -1.477, 29.578
+
+#### Nkotsi
+
+Code: RW4311, Coordinates: -1.574, 29.618
+
+#### Nyange
+
+Code: RW4312, Coordinates: -1.433, 29.624
+
+#### Remera
+
+Code: RW4313, Coordinates: -2.093, 30.529
+
+#### Rwaza
+
+Code: RW4314, Coordinates: -1.563, 29.671
+
+#### Shingiro
+
+Code: RW4315, Coordinates: -1.498, 29.517
+
+### Rulindo
+
+Code: RW41, Coordinates: -1.752, 29.999
+Sectors: 17
+
+#### Base
+
+Code: RW4101, Coordinates: -1.644, 29.897
+
+#### Burega
+
+Code: RW4102, Coordinates: -1.732, 30.039
+
+#### Bushoki
+
+Code: RW4103, Coordinates: -1.709, 29.908
+
+#### Buyoga
+
+Code: RW4104, Coordinates: -1.7, 30.026
+
+#### Cyinzuzi
+
+Code: RW4105, Coordinates: -1.76, 30.019
+
+#### Cyungo
+
+Code: RW4106, Coordinates: -1.613, 29.916
+
+#### Kinihira
+
+Code: RW4107, Coordinates: -1.66, 29.955
+
+#### Kisaro
+
+Code: RW4108, Coordinates: -1.638, 30.037
+
+#### Masoro
+
+Code: RW4109, Coordinates: -1.806, 30.07
+
+#### Mbogo
+
+Code: RW4110, Coordinates: -1.769, 29.956
+
+#### Murambi
+
+Code: RW4111, Coordinates: -1.815, 30.346
+
+#### Ngoma
+
+Code: RW4112, Coordinates: -1.814, 29.985
+
+#### Ntarabana
+
+Code: RW4113, Coordinates: -1.782, 30.092
+
+#### Rukozo
+
+Code: RW4114, Coordinates: -1.627, 29.947
+
+#### Rusiga
+
+Code: RW4115, Coordinates: -1.801, 29.939
+
+#### Shyrongi
+
+Code: RW4116, Coordinates: -1.871, 29.948
+
+#### Tumba
+
+Code: RW4117, Coordinates: -1.708, 29.951
+

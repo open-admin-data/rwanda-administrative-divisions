@@ -1,0 +1,30 @@
+{
+  "id": "RW5",
+  "level": 1,
+  "level_name": {
+    "local": "Intara",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Eastern Province",
+    "en": "Eastern Province",
+    "slug": "eastern-province"
+  },
+  "code": {
+    "id": "RW5",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 7,
+    "sector": 95
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.743",
+    "lon": "30.429"
+  },
+  "metadata": {},
+  "source": {}
+}

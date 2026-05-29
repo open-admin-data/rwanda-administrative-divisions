@@ -1,0 +1,47 @@
+{
+  "id": "RW57",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Bugesera",
+    "en": "Bugesera",
+    "slug": "bugesera"
+  },
+  "code": {
+    "id": "RW57",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW5",
+    "level": 1,
+    "name": {
+      "local": "Eastern Province",
+      "en": "Eastern Province",
+      "slug": "eastern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.233",
+    "lon": "30.167"
+  },
+  "metadata": {},
+  "source": {}
+}

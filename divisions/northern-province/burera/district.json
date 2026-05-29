@@ -1,0 +1,47 @@
+{
+  "id": "RW44",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Burera",
+    "en": "Burera",
+    "slug": "burera"
+  },
+  "code": {
+    "id": "RW44",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW4",
+    "level": 1,
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 17
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.461",
+    "lon": "29.827"
+  },
+  "metadata": {},
+  "source": {}
+}

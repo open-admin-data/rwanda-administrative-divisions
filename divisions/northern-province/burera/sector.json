@@ -1,0 +1,920 @@
+[
+  {
+    "id": "RW4401",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bungwe",
+      "en": "Bungwe",
+      "slug": "bungwe"
+    },
+    "code": {
+      "id": "RW4401",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.491",
+      "lon": "29.97"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4402",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Butaro",
+      "en": "Butaro",
+      "slug": "butaro"
+    },
+    "code": {
+      "id": "RW4402",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.397",
+      "lon": "29.847"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4403",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyanika",
+      "en": "Cyanika",
+      "slug": "cyanika"
+    },
+    "code": {
+      "id": "RW4403",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.376",
+      "lon": "29.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4404",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyeru",
+      "en": "Cyeru",
+      "slug": "cyeru"
+    },
+    "code": {
+      "id": "RW4404",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.513",
+      "lon": "29.826"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4405",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gahunga",
+      "en": "Gahunga",
+      "slug": "gahunga"
+    },
+    "code": {
+      "id": "RW4405",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.421",
+      "lon": "29.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4406",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatebe",
+      "en": "Gatebe",
+      "slug": "gatebe"
+    },
+    "code": {
+      "id": "RW4406",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.542",
+      "lon": "29.948"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4407",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gitovu",
+      "en": "Gitovu",
+      "slug": "gitovu"
+    },
+    "code": {
+      "id": "RW4407",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.488",
+      "lon": "29.78"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4408",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kagogo",
+      "en": "Kagogo",
+      "slug": "kagogo"
+    },
+    "code": {
+      "id": "RW4408",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.381",
+      "lon": "29.771"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4409",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinoni",
+      "en": "Kinoni",
+      "slug": "kinoni"
+    },
+    "code": {
+      "id": "RW4409",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.457",
+      "lon": "29.741"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4410",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinyababa",
+      "en": "Kinyababa",
+      "slug": "kinyababa"
+    },
+    "code": {
+      "id": "RW4410",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.378",
+      "lon": "29.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4411",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kivuye",
+      "en": "Kivuye",
+      "slug": "kivuye"
+    },
+    "code": {
+      "id": "RW4411",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.449",
+      "lon": "29.906"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4412",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nemba",
+      "en": "Nemba",
+      "slug": "nemba"
+    },
+    "code": {
+      "id": "RW4412",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.573",
+      "lon": "29.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4413",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugarama",
+      "en": "Rugarama",
+      "slug": "rugarama"
+    },
+    "code": {
+      "id": "RW4413",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.701",
+      "lon": "30.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4414",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugengabari",
+      "en": "Rugengabari",
+      "slug": "rugengabari"
+    },
+    "code": {
+      "id": "RW4414",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.543",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4415",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruhunde",
+      "en": "Ruhunde",
+      "slug": "ruhunde"
+    },
+    "code": {
+      "id": "RW4415",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.562",
+      "lon": "29.918"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4416",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusarabuye",
+      "en": "Rusarabuye",
+      "slug": "rusarabuye"
+    },
+    "code": {
+      "id": "RW4416",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.461",
+      "lon": "29.833"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4417",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwerere",
+      "en": "Rwerere",
+      "slug": "rwerere"
+    },
+    "code": {
+      "id": "RW4417",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW44",
+      "level": 2,
+      "name": {
+        "local": "Burera",
+        "en": "Burera",
+        "slug": "burera"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW44",
+        "level": 2,
+        "name": {
+          "local": "Burera",
+          "en": "Burera",
+          "slug": "burera"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.514",
+      "lon": "29.87"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

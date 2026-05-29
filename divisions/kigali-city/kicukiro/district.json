@@ -1,0 +1,47 @@
+{
+  "id": "RW13",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kicukiro",
+    "en": "Kicukiro",
+    "slug": "kicukiro"
+  },
+  "code": {
+    "id": "RW13",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW1",
+    "level": 1,
+    "name": {
+      "local": "Kigali City",
+      "en": "Kigali City",
+      "slug": "kigali-city"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW1",
+      "level": 1,
+      "name": {
+        "local": "Kigali City",
+        "en": "Kigali City",
+        "slug": "kigali-city"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 10
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.016",
+    "lon": "30.143"
+  },
+  "metadata": {},
+  "source": {}
+}

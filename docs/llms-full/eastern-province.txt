@@ -1,0 +1,424 @@
+# Eastern Province — Rwanda Administrative Divisions
+
+> 7 districts, 95 sectors
+> Code: RW5
+> Coordinates: -1.743, 30.429
+> Last updated: 2026-05-29. License: CC-BY-4.0.
+
+## Districts
+
+### Bugesera
+
+Code: RW57, Coordinates: -2.233, 30.167
+Sectors: 15
+
+#### Gashora
+
+Code: RW5701, Coordinates: -2.236, 30.245
+
+#### Juru
+
+Code: RW5702, Coordinates: -2.109, 30.218
+
+#### Kamabuye
+
+Code: RW5703, Coordinates: -2.377, 30.136
+
+#### Mareba
+
+Code: RW5704, Coordinates: -2.263, 30.067
+
+#### Mayange
+
+Code: RW5705, Coordinates: -2.248, 30.152
+
+#### Musenyi
+
+Code: RW5706, Coordinates: -2.176, 30.038
+
+#### Mwogo
+
+Code: RW5707, Coordinates: -2.072, 30.148
+
+#### Ngeruka
+
+Code: RW5708, Coordinates: -2.32, 30.094
+
+#### Ntarama
+
+Code: RW5709, Coordinates: -2.097, 30.061
+
+#### Nyamata
+
+Code: RW5710, Coordinates: -2.141, 30.096
+
+#### Nyarugenge
+
+Code: RW5711, Coordinates: -2.303, 29.999
+
+#### Rilima
+
+Code: RW5712, Coordinates: -2.171, 30.207
+
+#### Ruhuha
+
+Code: RW5713, Coordinates: -2.319, 30.059
+
+#### Rweru
+
+Code: RW5714, Coordinates: -2.293, 30.268
+
+#### Shyara
+
+Code: RW5715, Coordinates: -2.255, 29.998
+
+### Gatsibo
+
+Code: RW53, Coordinates: -1.667, 30.501
+Sectors: 14
+
+#### Gasange
+
+Code: RW5301, Coordinates: -1.801, 30.292
+
+#### Gatsibo
+
+Code: RW5302, Coordinates: -1.606, 30.246
+
+#### Gitoki
+
+Code: RW5303, Coordinates: -1.633, 30.346
+
+#### Kabarore
+
+Code: RW5304, Coordinates: -1.56, 30.383
+
+#### Kageyo
+
+Code: RW5305, Coordinates: -1.664, 30.261
+
+#### Kiramuruzi
+
+Code: RW5306, Coordinates: -1.825, 30.404
+
+#### Kiziguro
+
+Code: RW5307, Coordinates: -1.755, 30.409
+
+#### Muhura
+
+Code: RW5308, Coordinates: -1.755, 30.293
+
+#### Murambi
+
+Code: RW5309, Coordinates: -1.815, 30.346
+
+#### Ngarama
+
+Code: RW5310, Coordinates: -1.526, 30.271
+
+#### Nyagihanga
+
+Code: RW5311, Coordinates: -1.559, 30.202
+
+#### Remera
+
+Code: RW5312, Coordinates: -2.093, 30.529
+
+#### Rugarama
+
+Code: RW5313, Coordinates: -1.701, 30.404
+
+#### Rwimbogo
+
+Code: RW5314, Coordinates: -1.566, 30.611
+
+### Kayonza
+
+Code: RW54, Coordinates: -1.862, 30.629
+Sectors: 12
+
+#### Gahini
+
+Code: RW5401, Coordinates: -1.766, 30.568
+
+#### Kabare
+
+Code: RW5402, Coordinates: -2.023, 30.659
+
+#### Kabarondo
+
+Code: RW5403, Coordinates: -2.014, 30.542
+
+#### Mukarange
+
+Code: RW5404, Coordinates: -1.9, 30.51
+
+#### Murama
+
+Code: RW5405, Coordinates: -2.225, 30.564
+
+#### Murundi
+
+Code: RW5406, Coordinates: -1.702, 30.641
+
+#### Mwiri
+
+Code: RW5407, Coordinates: -1.847, 30.681
+
+#### Ndego
+
+Code: RW5408, Coordinates: -1.991, 30.746
+
+#### Nyamirama
+
+Code: RW5409, Coordinates: -1.957, 30.528
+
+#### Rukara
+
+Code: RW5410, Coordinates: -1.79, 30.471
+
+#### Ruramira
+
+Code: RW5411, Coordinates: -2.006, 30.5
+
+#### Rwinkwavu
+
+Code: RW5412, Coordinates: -1.947, 30.62
+
+### Kirehe
+
+Code: RW55, Coordinates: -2.196, 30.679
+Sectors: 12
+
+#### Gahara
+
+Code: RW5501, Coordinates: -2.345, 30.512
+
+#### Gatore
+
+Code: RW5502, Coordinates: -2.339, 30.577
+
+#### Kigarama
+
+Code: RW5503, Coordinates: -2.351, 30.705
+
+#### Kigina
+
+Code: RW5504, Coordinates: -2.261, 30.705
+
+#### Kirehe
+
+Code: RW5505, Coordinates: -2.261, 30.628
+
+#### Mahama
+
+Code: RW5506, Coordinates: -2.261, 30.826
+
+#### Mpanga
+
+Code: RW5507, Coordinates: -2.093, 30.827
+
+#### Musaza
+
+Code: RW5508, Coordinates: -2.35, 30.624
+
+#### Mushikiri
+
+Code: RW5509, Coordinates: -2.19, 30.656
+
+#### Nasho
+
+Code: RW5510, Coordinates: -2.109, 30.72
+
+#### Nyamugari
+
+Code: RW5511, Coordinates: -2.309, 30.788
+
+#### Nyarubuye
+
+Code: RW5512, Coordinates: -2.204, 30.758
+
+### Ngoma
+
+Code: RW56, Coordinates: -2.198, 30.46
+Sectors: 14
+
+#### Gashanda
+
+Code: RW5601, Coordinates: -2.171, 30.475
+
+#### Jarama
+
+Code: RW5602, Coordinates: -2.281, 30.385
+
+#### Karembo
+
+Code: RW5603, Coordinates: -2.131, 30.448
+
+#### Kazo
+
+Code: RW5604, Coordinates: -2.21, 30.495
+
+#### Kibungo
+
+Code: RW5605, Coordinates: -2.137, 30.57
+
+#### Mugesera
+
+Code: RW5606, Coordinates: -2.119, 30.362
+
+#### Murama
+
+Code: RW5607, Coordinates: -2.225, 30.564
+
+#### Mutenderi
+
+Code: RW5608, Coordinates: -2.286, 30.48
+
+#### Remera
+
+Code: RW5609, Coordinates: -2.093, 30.529
+
+#### Rukira
+
+Code: RW5610, Coordinates: -2.158, 30.611
+
+#### Rukumberi
+
+Code: RW5611, Coordinates: -2.168, 30.322
+
+#### Rurenge
+
+Code: RW5612, Coordinates: -2.109, 30.501
+
+#### Sake
+
+Code: RW5613, Coordinates: -2.228, 30.406
+
+#### Zaza
+
+Code: RW5614, Coordinates: -2.146, 30.391
+
+### Nyagatare
+
+Code: RW52, Coordinates: -1.298, 30.406
+Sectors: 14
+
+#### Gatunda
+
+Code: RW5201, Coordinates: -1.41, 30.2
+
+#### Karama
+
+Code: RW5202, Coordinates: -1.363, 30.184
+
+#### Karangazi
+
+Code: RW5203, Coordinates: -1.435, 30.534
+
+#### Katabagemu
+
+Code: RW5204, Coordinates: -1.472, 30.318
+
+#### Kiyombe
+
+Code: RW5205, Coordinates: -1.43, 30.118
+
+#### Matimba
+
+Code: RW5206, Coordinates: -1.118, 30.439
+
+#### Mimuri
+
+Code: RW5207, Coordinates: -1.461, 30.229
+
+#### Mukama
+
+Code: RW5208, Coordinates: -1.471, 30.196
+
+#### Musheri
+
+Code: RW5209, Coordinates: -1.122, 30.38
+
+#### Nyagatare
+
+Code: RW5210, Coordinates: -1.343, 30.353
+
+#### Rukomo
+
+Code: RW5211, Coordinates: -1.368, 30.266
+
+#### Rwempasha
+
+Code: RW5212, Coordinates: -1.211, 30.321
+
+#### Rwimiyaga
+
+Code: RW5213, Coordinates: -1.26, 30.466
+
+#### Tabagwe
+
+Code: RW5214, Coordinates: -1.297, 30.24
+
+### Rwamagana
+
+Code: RW51, Coordinates: -1.979, 30.355
+Sectors: 14
+
+#### Fumbwe
+
+Code: RW5101, Coordinates: -1.862, 30.285
+
+#### Gahengeri
+
+Code: RW5102, Coordinates: -1.948, 30.306
+
+#### Gishali
+
+Code: RW5103, Coordinates: -1.899, 30.409
+
+#### Karenge
+
+Code: RW5104, Coordinates: -2.086, 30.31
+
+#### Kigabiro
+
+Code: RW5105, Coordinates: -1.988, 30.442
+
+#### Muhazi
+
+Code: RW5106, Coordinates: -1.902, 30.451
+
+#### Munyaga
+
+Code: RW5107, Coordinates: -2.035, 30.455
+
+#### Munyiginya
+
+Code: RW5108, Coordinates: -1.915, 30.373
+
+#### Musha
+
+Code: RW5109, Coordinates: -1.909, 30.33
+
+#### Muyumbu
+
+Code: RW5110, Coordinates: -1.997, 30.267
+
+#### Mwulire
+
+Code: RW5111, Coordinates: -1.98, 30.376
+
+#### Nyakaliro
+
+Code: RW5112, Coordinates: -2.048, 30.261
+
+#### Nzige
+
+Code: RW5113, Coordinates: -2.029, 30.334
+
+#### Rubona
+
+Code: RW5114, Coordinates: -2.04, 30.399
+

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW3301",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bugeshi",
+      "en": "Bugeshi",
+      "slug": "bugeshi"
+    },
+    "code": {
+      "id": "RW3301",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.542",
+      "lon": "29.377"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3302",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busasamana",
+      "en": "Busasamana",
+      "slug": "busasamana"
+    },
+    "code": {
+      "id": "RW3302",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.582",
+      "lon": "29.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3303",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyanzarwe",
+      "en": "Cyanzarwe",
+      "slug": "cyanzarwe"
+    },
+    "code": {
+      "id": "RW3303",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.637",
+      "lon": "29.319"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3304",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gisenyi",
+      "en": "Gisenyi",
+      "slug": "gisenyi"
+    },
+    "code": {
+      "id": "RW3304",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.691",
+      "lon": "29.259"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3305",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kanama",
+      "en": "Kanama",
+      "slug": "kanama"
+    },
+    "code": {
+      "id": "RW3305",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.708",
+      "lon": "29.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3306",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kanzenze",
+      "en": "Kanzenze",
+      "slug": "kanzenze"
+    },
+    "code": {
+      "id": "RW3306",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.654",
+      "lon": "29.389"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3307",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mudende",
+      "en": "Mudende",
+      "slug": "mudende"
+    },
+    "code": {
+      "id": "RW3307",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.597",
+      "lon": "29.387"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3308",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyakiriba",
+      "en": "Nyakiriba",
+      "slug": "nyakiriba"
+    },
+    "code": {
+      "id": "RW3308",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.673",
+      "lon": "29.355"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3309",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamyumba",
+      "en": "Nyamyumba",
+      "slug": "nyamyumba"
+    },
+    "code": {
+      "id": "RW3309",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.74",
+      "lon": "29.284"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3310",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyundo",
+      "en": "Nyundo",
+      "slug": "nyundo"
+    },
+    "code": {
+      "id": "RW3310",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.721",
+      "lon": "29.334"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3311",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rubavu",
+      "en": "Rubavu",
+      "slug": "rubavu"
+    },
+    "code": {
+      "id": "RW3311",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.655",
+      "lon": "29.288"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3312",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugerero",
+      "en": "Rugerero",
+      "slug": "rugerero"
+    },
+    "code": {
+      "id": "RW3312",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW33",
+      "level": 2,
+      "name": {
+        "local": "Rubavu",
+        "en": "Rubavu",
+        "slug": "rubavu"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW33",
+        "level": 2,
+        "name": {
+          "local": "Rubavu",
+          "en": "Rubavu",
+          "slug": "rubavu"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.692",
+      "lon": "29.302"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

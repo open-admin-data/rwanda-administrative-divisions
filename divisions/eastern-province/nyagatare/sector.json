@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW5201",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatunda",
+      "en": "Gatunda",
+      "slug": "gatunda"
+    },
+    "code": {
+      "id": "RW5201",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.41",
+      "lon": "30.2"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5202",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karama",
+      "en": "Karama",
+      "slug": "karama"
+    },
+    "code": {
+      "id": "RW5202",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.363",
+      "lon": "30.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5203",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karangazi",
+      "en": "Karangazi",
+      "slug": "karangazi"
+    },
+    "code": {
+      "id": "RW5203",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.435",
+      "lon": "30.534"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5204",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Katabagemu",
+      "en": "Katabagemu",
+      "slug": "katabagemu"
+    },
+    "code": {
+      "id": "RW5204",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.472",
+      "lon": "30.318"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5205",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kiyombe",
+      "en": "Kiyombe",
+      "slug": "kiyombe"
+    },
+    "code": {
+      "id": "RW5205",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.43",
+      "lon": "30.118"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5206",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Matimba",
+      "en": "Matimba",
+      "slug": "matimba"
+    },
+    "code": {
+      "id": "RW5206",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.118",
+      "lon": "30.439"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5207",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mimuri",
+      "en": "Mimuri",
+      "slug": "mimuri"
+    },
+    "code": {
+      "id": "RW5207",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.461",
+      "lon": "30.229"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5208",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukama",
+      "en": "Mukama",
+      "slug": "mukama"
+    },
+    "code": {
+      "id": "RW5208",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.471",
+      "lon": "30.196"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5209",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Musheri",
+      "en": "Musheri",
+      "slug": "musheri"
+    },
+    "code": {
+      "id": "RW5209",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.122",
+      "lon": "30.38"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5210",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyagatare",
+      "en": "Nyagatare",
+      "slug": "nyagatare"
+    },
+    "code": {
+      "id": "RW5210",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.343",
+      "lon": "30.353"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5211",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rukomo",
+      "en": "Rukomo",
+      "slug": "rukomo"
+    },
+    "code": {
+      "id": "RW5211",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.368",
+      "lon": "30.266"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5212",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwempasha",
+      "en": "Rwempasha",
+      "slug": "rwempasha"
+    },
+    "code": {
+      "id": "RW5212",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.211",
+      "lon": "30.321"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5213",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwimiyaga",
+      "en": "Rwimiyaga",
+      "slug": "rwimiyaga"
+    },
+    "code": {
+      "id": "RW5213",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.26",
+      "lon": "30.466"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5214",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Tabagwe",
+      "en": "Tabagwe",
+      "slug": "tabagwe"
+    },
+    "code": {
+      "id": "RW5214",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW52",
+      "level": 2,
+      "name": {
+        "local": "Nyagatare",
+        "en": "Nyagatare",
+        "slug": "nyagatare"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW52",
+        "level": 2,
+        "name": {
+          "local": "Nyagatare",
+          "en": "Nyagatare",
+          "slug": "nyagatare"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.297",
+      "lon": "30.24"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

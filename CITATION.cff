@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite as below"
+type: dataset
+authors:
+  - name: "jakkrapongt"
+title: "Rwanda Administrative Divisions Dataset"
+version: "2026.05"
+date-released: "2026-05-29"
+url: "https://github.com/open-admin-data/rwanda-administrative-divisions"
+repository-code: "https://github.com/open-admin-data/rwanda-administrative-divisions"
+license: CC-BY-4.0
+keywords:
+  - rwanda
+  - administrative-divisions
+  - geography
+  - open-data
+  - dataset
+  - multilingual
+abstract: >
+  Open dataset of Rwanda's administrative hierarchy:
+  5 provinces, 30 districts, 416 sectors.
+  Bilingual with coordinates and postal codes where available.

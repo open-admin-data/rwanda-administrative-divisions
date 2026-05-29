@@ -1,0 +1,47 @@
+{
+  "id": "RW43",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Musanze",
+    "en": "Musanze",
+    "slug": "musanze"
+  },
+  "code": {
+    "id": "RW43",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW4",
+    "level": 1,
+    "name": {
+      "local": "Northern Province",
+      "en": "Northern Province",
+      "slug": "northern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW4",
+      "level": 1,
+      "name": {
+        "local": "Northern Province",
+        "en": "Northern Province",
+        "slug": "northern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 15
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.492",
+    "lon": "29.608"
+  },
+  "metadata": {},
+  "source": {}
+}

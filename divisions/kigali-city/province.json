@@ -1,0 +1,30 @@
+{
+  "id": "RW1",
+  "level": 1,
+  "level_name": {
+    "local": "Intara",
+    "en": "Province"
+  },
+  "name": {
+    "local": "Kigali City",
+    "en": "Kigali City",
+    "slug": "kigali-city"
+  },
+  "code": {
+    "id": "RW1",
+    "iso": null
+  },
+  "parent": null,
+  "ancestors": [],
+  "children_count": {
+    "district": 3,
+    "sector": 35
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.957",
+    "lon": "30.103"
+  },
+  "metadata": {},
+  "source": {}
+}

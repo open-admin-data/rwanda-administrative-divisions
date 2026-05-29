@@ -1,0 +1,650 @@
+[
+  {
+    "id": "RW2701",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyeza",
+      "en": "Cyeza",
+      "slug": "cyeza"
+    },
+    "code": {
+      "id": "RW2701",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.016",
+      "lon": "29.777"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2702",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabacuzi",
+      "en": "Kabacuzi",
+      "slug": "kabacuzi"
+    },
+    "code": {
+      "id": "RW2702",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.95",
+      "lon": "29.744"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2703",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibangu",
+      "en": "Kibangu",
+      "slug": "kibangu"
+    },
+    "code": {
+      "id": "RW2703",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.859",
+      "lon": "29.694"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2704",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kiyumba",
+      "en": "Kiyumba",
+      "slug": "kiyumba"
+    },
+    "code": {
+      "id": "RW2704",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.879",
+      "lon": "29.765"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2705",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhanga",
+      "en": "Muhanga",
+      "slug": "muhanga"
+    },
+    "code": {
+      "id": "RW2705",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.038",
+      "lon": "29.721"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2706",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mushishiro",
+      "en": "Mushishiro",
+      "slug": "mushishiro"
+    },
+    "code": {
+      "id": "RW2706",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.01",
+      "lon": "29.667"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2707",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyabinoni",
+      "en": "Nyabinoni",
+      "slug": "nyabinoni"
+    },
+    "code": {
+      "id": "RW2707",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.776",
+      "lon": "29.689"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2708",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyamabuye",
+      "en": "Nyamabuye",
+      "slug": "nyamabuye"
+    },
+    "code": {
+      "id": "RW2708",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.083",
+      "lon": "29.742"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2709",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarusange",
+      "en": "Nyarusange",
+      "slug": "nyarusange"
+    },
+    "code": {
+      "id": "RW2709",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.079",
+      "lon": "29.661"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2710",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rongi",
+      "en": "Rongi",
+      "slug": "rongi"
+    },
+    "code": {
+      "id": "RW2710",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.81",
+      "lon": "29.749"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2711",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugendabari",
+      "en": "Rugendabari",
+      "slug": "rugendabari"
+    },
+    "code": {
+      "id": "RW2711",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.945",
+      "lon": "29.688"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2712",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Shyogwe",
+      "en": "Shyogwe",
+      "slug": "shyogwe"
+    },
+    "code": {
+      "id": "RW2712",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW27",
+      "level": 2,
+      "name": {
+        "local": "Muhanga",
+        "en": "Muhanga",
+        "slug": "muhanga"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW27",
+        "level": 2,
+        "name": {
+          "local": "Muhanga",
+          "en": "Muhanga",
+          "slug": "muhanga"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.104",
+      "lon": "29.773"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,1028 @@
+[
+  {
+    "id": "RW4201",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busengo",
+      "en": "Busengo",
+      "slug": "busengo"
+    },
+    "code": {
+      "id": "RW4201",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.634",
+      "lon": "29.712"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4202",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Coko",
+      "en": "Coko",
+      "slug": "coko"
+    },
+    "code": {
+      "id": "RW4202",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.781",
+      "lon": "29.811"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4203",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyabingo",
+      "en": "Cyabingo",
+      "slug": "cyabingo"
+    },
+    "code": {
+      "id": "RW4203",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.588",
+      "lon": "29.696"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4204",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gakenke",
+      "en": "Gakenke",
+      "slug": "gakenke"
+    },
+    "code": {
+      "id": "RW4204",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.673",
+      "lon": "29.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4205",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gashenyi",
+      "en": "Gashenyi",
+      "slug": "gashenyi"
+    },
+    "code": {
+      "id": "RW4205",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.639",
+      "lon": "29.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4206",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Janja",
+      "en": "Janja",
+      "slug": "janja"
+    },
+    "code": {
+      "id": "RW4206",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.666",
+      "lon": "29.711"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4207",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kamubuga",
+      "en": "Kamubuga",
+      "slug": "kamubuga"
+    },
+    "code": {
+      "id": "RW4207",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.579",
+      "lon": "29.799"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4208",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karambo",
+      "en": "Karambo",
+      "slug": "karambo"
+    },
+    "code": {
+      "id": "RW4208",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.629",
+      "lon": "29.827"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4209",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kivuruga",
+      "en": "Kivuruga",
+      "slug": "kivuruga"
+    },
+    "code": {
+      "id": "RW4209",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.608",
+      "lon": "29.739"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4210",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mataba",
+      "en": "Mataba",
+      "slug": "mataba"
+    },
+    "code": {
+      "id": "RW4210",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.723",
+      "lon": "29.755"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4211",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Minazi",
+      "en": "Minazi",
+      "slug": "minazi"
+    },
+    "code": {
+      "id": "RW4211",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.738",
+      "lon": "29.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4212",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mugunga",
+      "en": "Mugunga",
+      "slug": "mugunga"
+    },
+    "code": {
+      "id": "RW4212",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.693",
+      "lon": "29.655"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4213",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhondo",
+      "en": "Muhondo",
+      "slug": "muhondo"
+    },
+    "code": {
+      "id": "RW4213",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.811",
+      "lon": "29.893"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4214",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muyongwe",
+      "en": "Muyongwe",
+      "slug": "muyongwe"
+    },
+    "code": {
+      "id": "RW4214",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.736",
+      "lon": "29.897"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4215",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muzo",
+      "en": "Muzo",
+      "slug": "muzo"
+    },
+    "code": {
+      "id": "RW4215",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.714",
+      "lon": "29.708"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4216",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nemba",
+      "en": "Nemba",
+      "slug": "nemba"
+    },
+    "code": {
+      "id": "RW4216",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.573",
+      "lon": "29.867"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4217",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruli",
+      "en": "Ruli",
+      "slug": "ruli"
+    },
+    "code": {
+      "id": "RW4217",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.819",
+      "lon": "29.836"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4218",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusasa",
+      "en": "Rusasa",
+      "slug": "rusasa"
+    },
+    "code": {
+      "id": "RW4218",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.624",
+      "lon": "29.657"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW4219",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rushashi",
+      "en": "Rushashi",
+      "slug": "rushashi"
+    },
+    "code": {
+      "id": "RW4219",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW42",
+      "level": 2,
+      "name": {
+        "local": "Gakenke",
+        "en": "Gakenke",
+        "slug": "gakenke"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW4",
+        "level": 1,
+        "name": {
+          "local": "Northern Province",
+          "en": "Northern Province",
+          "slug": "northern-province"
+        }
+      },
+      {
+        "id": "RW42",
+        "level": 2,
+        "name": {
+          "local": "Gakenke",
+          "en": "Gakenke",
+          "slug": "gakenke"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.72",
+      "lon": "29.848"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW5301",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gasange",
+      "en": "Gasange",
+      "slug": "gasange"
+    },
+    "code": {
+      "id": "RW5301",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.801",
+      "lon": "30.292"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5302",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatsibo",
+      "en": "Gatsibo",
+      "slug": "gatsibo"
+    },
+    "code": {
+      "id": "RW5302",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.606",
+      "lon": "30.246"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5303",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gitoki",
+      "en": "Gitoki",
+      "slug": "gitoki"
+    },
+    "code": {
+      "id": "RW5303",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.633",
+      "lon": "30.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5304",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabarore",
+      "en": "Kabarore",
+      "slug": "kabarore"
+    },
+    "code": {
+      "id": "RW5304",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.56",
+      "lon": "30.383"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5305",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kageyo",
+      "en": "Kageyo",
+      "slug": "kageyo"
+    },
+    "code": {
+      "id": "RW5305",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.664",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5306",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kiramuruzi",
+      "en": "Kiramuruzi",
+      "slug": "kiramuruzi"
+    },
+    "code": {
+      "id": "RW5306",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.825",
+      "lon": "30.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5307",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kiziguro",
+      "en": "Kiziguro",
+      "slug": "kiziguro"
+    },
+    "code": {
+      "id": "RW5307",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.755",
+      "lon": "30.409"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5308",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhura",
+      "en": "Muhura",
+      "slug": "muhura"
+    },
+    "code": {
+      "id": "RW5308",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.755",
+      "lon": "30.293"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5309",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Murambi",
+      "en": "Murambi",
+      "slug": "murambi"
+    },
+    "code": {
+      "id": "RW5309",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.815",
+      "lon": "30.346"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5310",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngarama",
+      "en": "Ngarama",
+      "slug": "ngarama"
+    },
+    "code": {
+      "id": "RW5310",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.526",
+      "lon": "30.271"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5311",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyagihanga",
+      "en": "Nyagihanga",
+      "slug": "nyagihanga"
+    },
+    "code": {
+      "id": "RW5311",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.559",
+      "lon": "30.202"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5312",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Remera",
+      "en": "Remera",
+      "slug": "remera"
+    },
+    "code": {
+      "id": "RW5312",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.093",
+      "lon": "30.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5313",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rugarama",
+      "en": "Rugarama",
+      "slug": "rugarama"
+    },
+    "code": {
+      "id": "RW5313",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.701",
+      "lon": "30.404"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW5314",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwimbogo",
+      "en": "Rwimbogo",
+      "slug": "rwimbogo"
+    },
+    "code": {
+      "id": "RW5314",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW53",
+      "level": 2,
+      "name": {
+        "local": "Gatsibo",
+        "en": "Gatsibo",
+        "slug": "gatsibo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      },
+      {
+        "id": "RW53",
+        "level": 2,
+        "name": {
+          "local": "Gatsibo",
+          "en": "Gatsibo",
+          "slug": "gatsibo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.566",
+      "lon": "30.611"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

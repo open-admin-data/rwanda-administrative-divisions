@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW2401",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gishamvu",
+      "en": "Gishamvu",
+      "slug": "gishamvu"
+    },
+    "code": {
+      "id": "RW2401",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.656",
+      "lon": "29.697"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2402",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Huye",
+      "en": "Huye",
+      "slug": "huye"
+    },
+    "code": {
+      "id": "RW2402",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.585",
+      "lon": "29.703"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2403",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Karama",
+      "en": "Karama",
+      "slug": "karama"
+    },
+    "code": {
+      "id": "RW2403",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.363",
+      "lon": "30.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2404",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    },
+    "code": {
+      "id": "RW2404",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.472",
+      "lon": "29.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2405",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinazi",
+      "en": "Kinazi",
+      "slug": "kinazi"
+    },
+    "code": {
+      "id": "RW2405",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.18",
+      "lon": "29.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2406",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Maraba",
+      "en": "Maraba",
+      "slug": "maraba"
+    },
+    "code": {
+      "id": "RW2406",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.542",
+      "lon": "29.635"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2407",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mbazi",
+      "en": "Mbazi",
+      "slug": "mbazi"
+    },
+    "code": {
+      "id": "RW2407",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.375",
+      "lon": "29.592"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2408",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukura",
+      "en": "Mukura",
+      "slug": "mukura"
+    },
+    "code": {
+      "id": "RW2408",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.017",
+      "lon": "29.482"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2409",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngoma",
+      "en": "Ngoma",
+      "slug": "ngoma"
+    },
+    "code": {
+      "id": "RW2409",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.814",
+      "lon": "29.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2410",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruhashya",
+      "en": "Ruhashya",
+      "slug": "ruhashya"
+    },
+    "code": {
+      "id": "RW2410",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.549",
+      "lon": "29.731"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2411",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusatira",
+      "en": "Rusatira",
+      "slug": "rusatira"
+    },
+    "code": {
+      "id": "RW2411",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.468",
+      "lon": "29.79"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2412",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwaniro",
+      "en": "Rwaniro",
+      "slug": "rwaniro"
+    },
+    "code": {
+      "id": "RW2412",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.432",
+      "lon": "29.704"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2413",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Simbi",
+      "en": "Simbi",
+      "slug": "simbi"
+    },
+    "code": {
+      "id": "RW2413",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.498",
+      "lon": "29.682"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2414",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Tumba",
+      "en": "Tumba",
+      "slug": "tumba"
+    },
+    "code": {
+      "id": "RW2414",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW24",
+      "level": 2,
+      "name": {
+        "local": "Huye",
+        "en": "Huye",
+        "slug": "huye"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW24",
+        "level": 2,
+        "name": {
+          "local": "Huye",
+          "en": "Huye",
+          "slug": "huye"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.708",
+      "lon": "29.951"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

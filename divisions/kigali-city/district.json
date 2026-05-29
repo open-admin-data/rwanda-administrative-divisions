@@ -1,0 +1,143 @@
+[
+  {
+    "id": "RW12",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gasabo",
+      "en": "Gasabo",
+      "slug": "gasabo"
+    },
+    "code": {
+      "id": "RW12",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW1",
+      "level": 1,
+      "name": {
+        "local": "Kigali City",
+        "en": "Kigali City",
+        "slug": "kigali-city"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.884",
+      "lon": "30.133"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW13",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kicukiro",
+      "en": "Kicukiro",
+      "slug": "kicukiro"
+    },
+    "code": {
+      "id": "RW13",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW1",
+      "level": 1,
+      "name": {
+        "local": "Kigali City",
+        "en": "Kigali City",
+        "slug": "kigali-city"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.016",
+      "lon": "30.143"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW11",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyarugenge",
+      "en": "Nyarugenge",
+      "slug": "nyarugenge"
+    },
+    "code": {
+      "id": "RW11",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW1",
+      "level": 1,
+      "name": {
+        "local": "Kigali City",
+        "en": "Kigali City",
+        "slug": "kigali-city"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.971",
+      "lon": "30.032"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

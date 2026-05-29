@@ -1,0 +1,47 @@
+{
+  "id": "RW36",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rusizi",
+    "en": "Rusizi",
+    "slug": "rusizi"
+  },
+  "code": {
+    "id": "RW36",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW3",
+    "level": 1,
+    "name": {
+      "local": "Western Province",
+      "en": "Western Province",
+      "slug": "western-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 18
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.558",
+    "lon": "29.115"
+  },
+  "metadata": {},
+  "source": {}
+}

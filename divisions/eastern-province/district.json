@@ -1,0 +1,331 @@
+[
+  {
+    "id": "RW57",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Bugesera",
+      "en": "Bugesera",
+      "slug": "bugesera"
+    },
+    "code": {
+      "id": "RW57",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.233",
+      "lon": "30.167"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW53",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gatsibo",
+      "en": "Gatsibo",
+      "slug": "gatsibo"
+    },
+    "code": {
+      "id": "RW53",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.667",
+      "lon": "30.501"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW54",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kayonza",
+      "en": "Kayonza",
+      "slug": "kayonza"
+    },
+    "code": {
+      "id": "RW54",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.862",
+      "lon": "30.629"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW55",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kirehe",
+      "en": "Kirehe",
+      "slug": "kirehe"
+    },
+    "code": {
+      "id": "RW55",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.196",
+      "lon": "30.679"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW56",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ngoma",
+      "en": "Ngoma",
+      "slug": "ngoma"
+    },
+    "code": {
+      "id": "RW56",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.198",
+      "lon": "30.46"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW52",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyagatare",
+      "en": "Nyagatare",
+      "slug": "nyagatare"
+    },
+    "code": {
+      "id": "RW52",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.298",
+      "lon": "30.406"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW51",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rwamagana",
+      "en": "Rwamagana",
+      "slug": "rwamagana"
+    },
+    "code": {
+      "id": "RW51",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW5",
+        "level": 1,
+        "name": {
+          "local": "Eastern Province",
+          "en": "Eastern Province",
+          "slug": "eastern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.979",
+      "lon": "30.355"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

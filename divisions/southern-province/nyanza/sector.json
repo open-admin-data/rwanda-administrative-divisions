@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RW2101",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busasamana",
+      "en": "Busasamana",
+      "slug": "busasamana"
+    },
+    "code": {
+      "id": "RW2101",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.582",
+      "lon": "29.328"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2102",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busoro",
+      "en": "Busoro",
+      "slug": "busoro"
+    },
+    "code": {
+      "id": "RW2102",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.283",
+      "lon": "29.936"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2103",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyabakamyi",
+      "en": "Cyabakamyi",
+      "slug": "cyabakamyi"
+    },
+    "code": {
+      "id": "RW2103",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.294",
+      "lon": "29.644"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2104",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibilizi",
+      "en": "Kibilizi",
+      "slug": "kibilizi"
+    },
+    "code": {
+      "id": "RW2104",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.367",
+      "lon": "29.905"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2105",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigoma",
+      "en": "Kigoma",
+      "slug": "kigoma"
+    },
+    "code": {
+      "id": "RW2105",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.472",
+      "lon": "29.647"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2106",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mukingo",
+      "en": "Mukingo",
+      "slug": "mukingo"
+    },
+    "code": {
+      "id": "RW2106",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.286",
+      "lon": "29.73"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2107",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muyira",
+      "en": "Muyira",
+      "slug": "muyira"
+    },
+    "code": {
+      "id": "RW2107",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.346",
+      "lon": "29.85"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2108",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ntyazo",
+      "en": "Ntyazo",
+      "slug": "ntyazo"
+    },
+    "code": {
+      "id": "RW2108",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.415",
+      "lon": "29.883"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2109",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyagisozi",
+      "en": "Nyagisozi",
+      "slug": "nyagisozi"
+    },
+    "code": {
+      "id": "RW2109",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.765",
+      "lon": "29.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2110",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rwabicuma",
+      "en": "Rwabicuma",
+      "slug": "rwabicuma"
+    },
+    "code": {
+      "id": "RW2110",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW21",
+      "level": 2,
+      "name": {
+        "local": "Nyanza",
+        "en": "Nyanza",
+        "slug": "nyanza"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW21",
+        "level": 2,
+        "name": {
+          "local": "Nyanza",
+          "en": "Nyanza",
+          "slug": "nyanza"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.358",
+      "lon": "29.694"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

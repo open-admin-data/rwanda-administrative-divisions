@@ -1,0 +1,812 @@
+[
+  {
+    "id": "RW1201",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bumbogo",
+      "en": "Bumbogo",
+      "slug": "bumbogo"
+    },
+    "code": {
+      "id": "RW1201",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.885",
+      "lon": "30.154"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1202",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatsata",
+      "en": "Gatsata",
+      "slug": "gatsata"
+    },
+    "code": {
+      "id": "RW1202",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.923",
+      "lon": "30.043"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1203",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gikomero",
+      "en": "Gikomero",
+      "slug": "gikomero"
+    },
+    "code": {
+      "id": "RW1203",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.872",
+      "lon": "30.226"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1204",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gisozi",
+      "en": "Gisozi",
+      "slug": "gisozi"
+    },
+    "code": {
+      "id": "RW1204",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.918",
+      "lon": "30.063"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1205",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Jabana",
+      "en": "Jabana",
+      "slug": "jabana"
+    },
+    "code": {
+      "id": "RW1205",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.866",
+      "lon": "30.064"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1206",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Jali",
+      "en": "Jali",
+      "slug": "jali"
+    },
+    "code": {
+      "id": "RW1206",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.888",
+      "lon": "30.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1207",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kacyiru",
+      "en": "Kacyiru",
+      "slug": "kacyiru"
+    },
+    "code": {
+      "id": "RW1207",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.938",
+      "lon": "30.079"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1208",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kimihurura",
+      "en": "Kimihurura",
+      "slug": "kimihurura"
+    },
+    "code": {
+      "id": "RW1208",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.954",
+      "lon": "30.087"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1209",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kimironko",
+      "en": "Kimironko",
+      "slug": "kimironko"
+    },
+    "code": {
+      "id": "RW1209",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.94",
+      "lon": "30.122"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1210",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinyinya",
+      "en": "Kinyinya",
+      "slug": "kinyinya"
+    },
+    "code": {
+      "id": "RW1210",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.911",
+      "lon": "30.093"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1211",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ndera",
+      "en": "Ndera",
+      "slug": "ndera"
+    },
+    "code": {
+      "id": "RW1211",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.924",
+      "lon": "30.184"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1212",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nduba",
+      "en": "Nduba",
+      "slug": "nduba"
+    },
+    "code": {
+      "id": "RW1212",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.851",
+      "lon": "30.108"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1213",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Remera",
+      "en": "Remera",
+      "slug": "remera"
+    },
+    "code": {
+      "id": "RW1213",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.093",
+      "lon": "30.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1214",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusororo",
+      "en": "Rusororo",
+      "slug": "rusororo"
+    },
+    "code": {
+      "id": "RW1214",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.941",
+      "lon": "30.23"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1215",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rutunga",
+      "en": "Rutunga",
+      "slug": "rutunga"
+    },
+    "code": {
+      "id": "RW1215",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW12",
+      "level": 2,
+      "name": {
+        "local": "Gasabo",
+        "en": "Gasabo",
+        "slug": "gasabo"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW12",
+        "level": 2,
+        "name": {
+          "local": "Gasabo",
+          "en": "Gasabo",
+          "slug": "gasabo"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.824",
+      "lon": "30.174"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

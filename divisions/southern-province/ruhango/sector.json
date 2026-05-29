@@ -1,0 +1,488 @@
+[
+  {
+    "id": "RW2601",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bweramana",
+      "en": "Bweramana",
+      "slug": "bweramana"
+    },
+    "code": {
+      "id": "RW2601",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.228",
+      "lon": "29.71"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2602",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Byimana",
+      "en": "Byimana",
+      "slug": "byimana"
+    },
+    "code": {
+      "id": "RW2602",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.15",
+      "lon": "29.752"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2603",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabagali",
+      "en": "Kabagali",
+      "slug": "kabagali"
+    },
+    "code": {
+      "id": "RW2603",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.222",
+      "lon": "29.611"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2604",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinazi",
+      "en": "Kinazi",
+      "slug": "kinazi"
+    },
+    "code": {
+      "id": "RW2604",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.18",
+      "lon": "29.923"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2605",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kinihira",
+      "en": "Kinihira",
+      "slug": "kinihira"
+    },
+    "code": {
+      "id": "RW2605",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.66",
+      "lon": "29.955"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2606",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mbuye",
+      "en": "Mbuye",
+      "slug": "mbuye"
+    },
+    "code": {
+      "id": "RW2606",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.152",
+      "lon": "29.842"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2607",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mwendo",
+      "en": "Mwendo",
+      "slug": "mwendo"
+    },
+    "code": {
+      "id": "RW2607",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.156",
+      "lon": "29.668"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2608",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ntongwe",
+      "en": "Ntongwe",
+      "slug": "ntongwe"
+    },
+    "code": {
+      "id": "RW2608",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.233",
+      "lon": "29.881"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2609",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruhango",
+      "en": "Ruhango",
+      "slug": "ruhango"
+    },
+    "code": {
+      "id": "RW2609",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW26",
+      "level": 2,
+      "name": {
+        "local": "Ruhango",
+        "en": "Ruhango",
+        "slug": "ruhango"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW26",
+        "level": 2,
+        "name": {
+          "local": "Ruhango",
+          "en": "Ruhango",
+          "slug": "ruhango"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.855",
+      "lon": "29.388"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

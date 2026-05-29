@@ -1,0 +1,47 @@
+{
+  "id": "RW23",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Nyaruguru",
+    "en": "Nyaruguru",
+    "slug": "nyaruguru"
+  },
+  "code": {
+    "id": "RW23",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW2",
+    "level": 1,
+    "name": {
+      "local": "Southern Province",
+      "en": "Southern Province",
+      "slug": "southern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 14
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-2.686",
+    "lon": "29.537"
+  },
+  "metadata": {},
+  "source": {}
+}

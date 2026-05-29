@@ -1,0 +1,378 @@
+[
+  {
+    "id": "RW22",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Gisagara",
+      "en": "Gisagara",
+      "slug": "gisagara"
+    },
+    "code": {
+      "id": "RW22",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.608",
+      "lon": "29.834"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW24",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Huye",
+      "en": "Huye",
+      "slug": "huye"
+    },
+    "code": {
+      "id": "RW24",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.532",
+      "lon": "29.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW28",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Kamonyi",
+      "en": "Kamonyi",
+      "slug": "kamonyi"
+    },
+    "code": {
+      "id": "RW28",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.028",
+      "lon": "29.902"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW27",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Muhanga",
+      "en": "Muhanga",
+      "slug": "muhanga"
+    },
+    "code": {
+      "id": "RW27",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.939",
+      "lon": "29.715"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW25",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyamagabe",
+      "en": "Nyamagabe",
+      "slug": "nyamagabe"
+    },
+    "code": {
+      "id": "RW25",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 17
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.4",
+      "lon": "29.465"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW21",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyanza",
+      "en": "Nyanza",
+      "slug": "nyanza"
+    },
+    "code": {
+      "id": "RW21",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 10
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.344",
+      "lon": "29.783"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW23",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyaruguru",
+      "en": "Nyaruguru",
+      "slug": "nyaruguru"
+    },
+    "code": {
+      "id": "RW23",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 14
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.686",
+      "lon": "29.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW26",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ruhango",
+      "en": "Ruhango",
+      "slug": "ruhango"
+    },
+    "code": {
+      "id": "RW26",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW2",
+      "level": 1,
+      "name": {
+        "local": "Southern Province",
+        "en": "Southern Province",
+        "slug": "southern-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 9
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.193",
+      "lon": "29.776"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

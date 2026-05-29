@@ -1,0 +1,704 @@
+[
+  {
+    "id": "RW3501",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Bwira",
+      "en": "Bwira",
+      "slug": "bwira"
+    },
+    "code": {
+      "id": "RW3501",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.947",
+      "lon": "29.577"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3502",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatumba",
+      "en": "Gatumba",
+      "slug": "gatumba"
+    },
+    "code": {
+      "id": "RW3502",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.948",
+      "lon": "29.627"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3503",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Hindiro",
+      "en": "Hindiro",
+      "slug": "hindiro"
+    },
+    "code": {
+      "id": "RW3503",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.795",
+      "lon": "29.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3504",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kabaya",
+      "en": "Kabaya",
+      "slug": "kabaya"
+    },
+    "code": {
+      "id": "RW3504",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.782",
+      "lon": "29.552"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3505",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kageyo",
+      "en": "Kageyo",
+      "slug": "kageyo"
+    },
+    "code": {
+      "id": "RW3505",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.664",
+      "lon": "30.261"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3506",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kavumu",
+      "en": "Kavumu",
+      "slug": "kavumu"
+    },
+    "code": {
+      "id": "RW3506",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.857",
+      "lon": "29.529"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3507",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Matyazo",
+      "en": "Matyazo",
+      "slug": "matyazo"
+    },
+    "code": {
+      "id": "RW3507",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.765",
+      "lon": "29.623"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3508",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhanda",
+      "en": "Muhanda",
+      "slug": "muhanda"
+    },
+    "code": {
+      "id": "RW3508",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.8",
+      "lon": "29.472"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3509",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muhororo",
+      "en": "Muhororo",
+      "slug": "muhororo"
+    },
+    "code": {
+      "id": "RW3509",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.896",
+      "lon": "29.626"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3510",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ndaro",
+      "en": "Ndaro",
+      "slug": "ndaro"
+    },
+    "code": {
+      "id": "RW3510",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.991",
+      "lon": "29.576"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3511",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngororero",
+      "en": "Ngororero",
+      "slug": "ngororero"
+    },
+    "code": {
+      "id": "RW3511",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.822",
+      "lon": "29.625"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3512",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyange",
+      "en": "Nyange",
+      "slug": "nyange"
+    },
+    "code": {
+      "id": "RW3512",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.433",
+      "lon": "29.624"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW3513",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Sovu",
+      "en": "Sovu",
+      "slug": "sovu"
+    },
+    "code": {
+      "id": "RW3513",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW35",
+      "level": 2,
+      "name": {
+        "local": "Ngororero",
+        "en": "Ngororero",
+        "slug": "ngororero"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      },
+      {
+        "id": "RW35",
+        "level": 2,
+        "name": {
+          "local": "Ngororero",
+          "en": "Ngororero",
+          "slug": "ngororero"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.92",
+      "lon": "29.522"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

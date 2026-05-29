@@ -1,0 +1,47 @@
+{
+  "id": "RW33",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Rubavu",
+    "en": "Rubavu",
+    "slug": "rubavu"
+  },
+  "code": {
+    "id": "RW33",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW3",
+    "level": 1,
+    "name": {
+      "local": "Western Province",
+      "en": "Western Province",
+      "slug": "western-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.641",
+    "lon": "29.314"
+  },
+  "metadata": {},
+  "source": {}
+}

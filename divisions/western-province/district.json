@@ -1,0 +1,331 @@
+[
+  {
+    "id": "RW31",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Karongi",
+      "en": "Karongi",
+      "slug": "karongi"
+    },
+    "code": {
+      "id": "RW31",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.174",
+      "lon": "29.392"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW35",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Ngororero",
+      "en": "Ngororero",
+      "slug": "ngororero"
+    },
+    "code": {
+      "id": "RW35",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.904",
+      "lon": "29.537"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW34",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyabihu",
+      "en": "Nyabihu",
+      "slug": "nyabihu"
+    },
+    "code": {
+      "id": "RW34",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.642",
+      "lon": "29.51"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW37",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Nyamasheke",
+      "en": "Nyamasheke",
+      "slug": "nyamasheke"
+    },
+    "code": {
+      "id": "RW37",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 15
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.358",
+      "lon": "29.153"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW33",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rubavu",
+      "en": "Rubavu",
+      "slug": "rubavu"
+    },
+    "code": {
+      "id": "RW33",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 12
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.641",
+      "lon": "29.314"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW36",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rusizi",
+      "en": "Rusizi",
+      "slug": "rusizi"
+    },
+    "code": {
+      "id": "RW36",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 18
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.558",
+      "lon": "29.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW32",
+    "level": 2,
+    "level_name": {
+      "local": "Akarere",
+      "en": "District"
+    },
+    "name": {
+      "local": "Rutsiro",
+      "en": "Rutsiro",
+      "slug": "rutsiro"
+    },
+    "code": {
+      "id": "RW32",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW3",
+      "level": 1,
+      "name": {
+        "local": "Western Province",
+        "en": "Western Province",
+        "slug": "western-province"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW3",
+        "level": 1,
+        "name": {
+          "local": "Western Province",
+          "en": "Western Province",
+          "slug": "western-province"
+        }
+      }
+    ],
+    "children_count": {
+      "sector": 13
+    },
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.9",
+      "lon": "29.346"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

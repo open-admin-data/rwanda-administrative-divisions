@@ -1,0 +1,542 @@
+[
+  {
+    "id": "RW1301",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gahanga",
+      "en": "Gahanga",
+      "slug": "gahanga"
+    },
+    "code": {
+      "id": "RW1301",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.031",
+      "lon": "30.116"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1302",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gatenga",
+      "en": "Gatenga",
+      "slug": "gatenga"
+    },
+    "code": {
+      "id": "RW1302",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2",
+      "lon": "30.084"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1303",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Gikondo",
+      "en": "Gikondo",
+      "slug": "gikondo"
+    },
+    "code": {
+      "id": "RW1303",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.975",
+      "lon": "30.078"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1304",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kagarama",
+      "en": "Kagarama",
+      "slug": "kagarama"
+    },
+    "code": {
+      "id": "RW1304",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.998",
+      "lon": "30.113"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1305",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kanombe",
+      "en": "Kanombe",
+      "slug": "kanombe"
+    },
+    "code": {
+      "id": "RW1305",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.998",
+      "lon": "30.142"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1306",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kicukiro",
+      "en": "Kicukiro",
+      "slug": "kicukiro"
+    },
+    "code": {
+      "id": "RW1306",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.973",
+      "lon": "30.096"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1307",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kigarama",
+      "en": "Kigarama",
+      "slug": "kigarama"
+    },
+    "code": {
+      "id": "RW1307",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.351",
+      "lon": "30.705"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1308",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Masaka",
+      "en": "Masaka",
+      "slug": "masaka"
+    },
+    "code": {
+      "id": "RW1308",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.03",
+      "lon": "30.199"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1309",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Niboye",
+      "en": "Niboye",
+      "slug": "niboye"
+    },
+    "code": {
+      "id": "RW1309",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.976",
+      "lon": "30.115"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW1310",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyarugunga",
+      "en": "Nyarugunga",
+      "slug": "nyarugunga"
+    },
+    "code": {
+      "id": "RW1310",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW13",
+      "level": 2,
+      "name": {
+        "local": "Kicukiro",
+        "en": "Kicukiro",
+        "slug": "kicukiro"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW1",
+        "level": 1,
+        "name": {
+          "local": "Kigali City",
+          "en": "Kigali City",
+          "slug": "kigali-city"
+        }
+      },
+      {
+        "id": "RW13",
+        "level": 2,
+        "name": {
+          "local": "Kicukiro",
+          "en": "Kicukiro",
+          "slug": "kicukiro"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.977",
+      "lon": "30.152"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]

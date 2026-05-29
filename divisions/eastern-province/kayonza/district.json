@@ -1,0 +1,47 @@
+{
+  "id": "RW54",
+  "level": 2,
+  "level_name": {
+    "local": "Akarere",
+    "en": "District"
+  },
+  "name": {
+    "local": "Kayonza",
+    "en": "Kayonza",
+    "slug": "kayonza"
+  },
+  "code": {
+    "id": "RW54",
+    "iso": null
+  },
+  "parent": {
+    "id": "RW5",
+    "level": 1,
+    "name": {
+      "local": "Eastern Province",
+      "en": "Eastern Province",
+      "slug": "eastern-province"
+    }
+  },
+  "ancestors": [
+    {
+      "id": "RW5",
+      "level": 1,
+      "name": {
+        "local": "Eastern Province",
+        "en": "Eastern Province",
+        "slug": "eastern-province"
+      }
+    }
+  ],
+  "children_count": {
+    "sector": 12
+  },
+  "zip_codes": [],
+  "geo": {
+    "lat": "-1.862",
+    "lon": "30.629"
+  },
+  "metadata": {},
+  "source": {}
+}

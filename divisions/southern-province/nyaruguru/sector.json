@@ -1,0 +1,758 @@
+[
+  {
+    "id": "RW2301",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Busanze",
+      "en": "Busanze",
+      "slug": "busanze"
+    },
+    "code": {
+      "id": "RW2301",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.783",
+      "lon": "29.531"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2302",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Cyahinda",
+      "en": "Cyahinda",
+      "slug": "cyahinda"
+    },
+    "code": {
+      "id": "RW2302",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.755",
+      "lon": "29.598"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2303",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kibeho",
+      "en": "Kibeho",
+      "slug": "kibeho"
+    },
+    "code": {
+      "id": "RW2303",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.652",
+      "lon": "29.568"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2304",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Kivu",
+      "en": "Kivu",
+      "slug": "kivu"
+    },
+    "code": {
+      "id": "RW2304",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.604",
+      "lon": "29.426"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2305",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Mata",
+      "en": "Mata",
+      "slug": "mata"
+    },
+    "code": {
+      "id": "RW2305",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.598",
+      "lon": "29.563"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2306",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Muganza",
+      "en": "Muganza",
+      "slug": "muganza"
+    },
+    "code": {
+      "id": "RW2306",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.642",
+      "lon": "29.02"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2307",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Munini",
+      "en": "Munini",
+      "slug": "munini"
+    },
+    "code": {
+      "id": "RW2307",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.727",
+      "lon": "29.546"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2308",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngera",
+      "en": "Ngera",
+      "slug": "ngera"
+    },
+    "code": {
+      "id": "RW2308",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.707",
+      "lon": "29.693"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2309",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ngoma",
+      "en": "Ngoma",
+      "slug": "ngoma"
+    },
+    "code": {
+      "id": "RW2309",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-1.814",
+      "lon": "29.985"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2310",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyabimata",
+      "en": "Nyabimata",
+      "slug": "nyabimata"
+    },
+    "code": {
+      "id": "RW2310",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.735",
+      "lon": "29.413"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2311",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Nyagisozi",
+      "en": "Nyagisozi",
+      "slug": "nyagisozi"
+    },
+    "code": {
+      "id": "RW2311",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.765",
+      "lon": "29.631"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2312",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruheru",
+      "en": "Ruheru",
+      "slug": "ruheru"
+    },
+    "code": {
+      "id": "RW2312",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.776",
+      "lon": "29.437"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2313",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Ruramba",
+      "en": "Ruramba",
+      "slug": "ruramba"
+    },
+    "code": {
+      "id": "RW2313",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.577",
+      "lon": "29.516"
+    },
+    "metadata": {},
+    "source": {}
+  },
+  {
+    "id": "RW2314",
+    "level": 3,
+    "level_name": {
+      "local": "Umurenge",
+      "en": "Sector"
+    },
+    "name": {
+      "local": "Rusenge",
+      "en": "Rusenge",
+      "slug": "rusenge"
+    },
+    "code": {
+      "id": "RW2314",
+      "iso": null
+    },
+    "parent": {
+      "id": "RW23",
+      "level": 2,
+      "name": {
+        "local": "Nyaruguru",
+        "en": "Nyaruguru",
+        "slug": "nyaruguru"
+      }
+    },
+    "ancestors": [
+      {
+        "id": "RW2",
+        "level": 1,
+        "name": {
+          "local": "Southern Province",
+          "en": "Southern Province",
+          "slug": "southern-province"
+        }
+      },
+      {
+        "id": "RW23",
+        "level": 2,
+        "name": {
+          "local": "Nyaruguru",
+          "en": "Nyaruguru",
+          "slug": "nyaruguru"
+        }
+      }
+    ],
+    "children_count": {},
+    "zip_codes": [],
+    "geo": {
+      "lat": "-2.676",
+      "lon": "29.633"
+    },
+    "metadata": {},
+    "source": {}
+  }
+]
