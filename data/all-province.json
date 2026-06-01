@@ -27,7 +27,11 @@
       "lon": "30.103"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/rw/provinces/kigali-city/",
+      "api": "https://openadmindata.org/api/rw/"
+    }
   },
   {
     "id": "RW2",
@@ -57,7 +61,11 @@
       "lon": "29.643"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/rw/provinces/southern-province/",
+      "api": "https://openadmindata.org/api/rw/"
+    }
   },
   {
     "id": "RW3",
@@ -87,7 +95,11 @@
       "lon": "29.268"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/rw/provinces/western-province/",
+      "api": "https://openadmindata.org/api/rw/"
+    }
   },
   {
     "id": "RW4",
@@ -117,7 +129,11 @@
       "lon": "29.863"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/rw/provinces/northern-province/",
+      "api": "https://openadmindata.org/api/rw/"
+    }
   },
   {
     "id": "RW5",
@@ -147,6 +163,10 @@
       "lon": "30.429"
     },
     "metadata": {},
-    "source": {}
+    "source": {
+      "name": "Open Admin Data",
+      "url": "https://openadmindata.org/rw/provinces/eastern-province/",
+      "api": "https://openadmindata.org/api/rw/"
+    }
   }
 ]

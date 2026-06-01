@@ -26,5 +26,9 @@
     "lon": "30.429"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/rw/provinces/eastern-province/",
+    "api": "https://openadmindata.org/api/rw/"
+  }
 }

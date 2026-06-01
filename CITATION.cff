@@ -4,8 +4,8 @@ type: dataset
 authors:
   - name: "jakkrapongt"
 title: "Rwanda Administrative Divisions Dataset"
-version: "2026.05"
-date-released: "2026-05-29"
+version: "2026.06"
+date-released: "2026-06-01"
 url: "https://github.com/open-admin-data/rwanda-administrative-divisions"
 repository-code: "https://github.com/open-admin-data/rwanda-administrative-divisions"
 license: CC-BY-4.0

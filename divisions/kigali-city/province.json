@@ -26,5 +26,9 @@
     "lon": "30.103"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/rw/provinces/kigali-city/",
+    "api": "https://openadmindata.org/api/rw/"
+  }
 }

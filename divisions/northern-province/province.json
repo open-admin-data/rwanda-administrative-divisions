@@ -26,5 +26,9 @@
     "lon": "29.863"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/rw/provinces/northern-province/",
+    "api": "https://openadmindata.org/api/rw/"
+  }
 }

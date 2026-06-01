@@ -3,7 +3,7 @@
 > 5 districts, 89 sectors
 > Code: RW4
 > Coordinates: -1.611, 29.863
-> Last updated: 2026-05-29. License: CC-BY-4.0.
+> Last updated: 2026-06-01. License: CC-BY-4.0.
 
 ## Districts
 

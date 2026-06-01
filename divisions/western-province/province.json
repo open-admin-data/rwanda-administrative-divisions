@@ -26,5 +26,9 @@
     "lon": "29.268"
   },
   "metadata": {},
-  "source": {}
+  "source": {
+    "name": "Open Admin Data",
+    "url": "https://openadmindata.org/rw/provinces/western-province/",
+    "api": "https://openadmindata.org/api/rw/"
+  }
 }
